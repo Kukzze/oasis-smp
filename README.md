@@ -25,8 +25,8 @@ OasisVoid (built with OasisCore) is a tiny companion plugin that only provides a
 
 - `datapacks/voidsmp_arsenal`: custom weapons, armour, tools, vehicle items and their recipes.
 - `datapacks/voidsmp_enchantments`: extra enchantments.
-- `resourcepack`: models and textures for the custom items and vehicles, new monster looks, villager skins and
-  mob voices. A zipped copy is attached to every release.
+- `resourcepack`: models and textures for the custom items and vehicles, new monster looks and villager
+  skins. A zipped copy is attached to every release.
 - `tools`: the Node.js scripts that generate the content above, and a small map renderer. They are written
   against the layout of the server folder, so read them before running them.
 - `legacy`: older plugins that are no longer used. Kept for reference only, not built.
@@ -53,6 +53,6 @@ million generated jumps and fails if any of them is impossible.
 
 ## License
 
-The code is released under the MIT license, see [LICENSE](LICENSE). Textures and sounds in `resourcepack`
+The code is released under the MIT license, see [LICENSE](LICENSE). Textures in `resourcepack`
 that are based on Minecraft assets remain the property of Mojang and are shared under the
 [Minecraft usage guidelines](https://www.minecraft.net/usage-guidelines).
