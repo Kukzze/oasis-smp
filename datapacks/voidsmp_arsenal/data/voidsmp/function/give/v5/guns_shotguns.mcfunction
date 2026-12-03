@@ -1,0 +1,12 @@
+function voidsmp:give/dhamaka_pump_mk1
+function voidsmp:give/dhamaka_pump_mk2
+function voidsmp:give/dhamaka_pump_mk3
+function voidsmp:give/dunali_mk1
+function voidsmp:give/dunali_mk2
+function voidsmp:give/dunali_mk3
+function voidsmp:give/aandhi_auto_mk1
+function voidsmp:give/aandhi_auto_mk2
+function voidsmp:give/aandhi_auto_mk3
+function voidsmp:give/choti_sawed_mk1
+function voidsmp:give/choti_sawed_mk2
+function voidsmp:give/choti_sawed_mk3

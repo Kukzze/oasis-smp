@@ -1,0 +1,16 @@
+name: BlastGuard
+version: 1.0.0
+main: net.voidsmp.blastguard.BlastGuardPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+description: Explosions and withers cannot break blocks in the protected worlds (entity damage still applies).
+commands:
+  blastguard:
+    description: Reload the BlastGuard config.
+    usage: /blastguard reload
+    permission: blastguard.admin
+permissions:
+  blastguard.admin:
+    description: Allows /blastguard reload.
+    default: op

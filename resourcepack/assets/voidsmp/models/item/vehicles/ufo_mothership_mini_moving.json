@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/ufo_mothership_mini",
+  "textures": {
+    "g": "voidsmp:item/vehicles/fx/glow_red"
+  }
+}

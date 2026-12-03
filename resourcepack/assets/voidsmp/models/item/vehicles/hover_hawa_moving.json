@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/hover_hawa",
+  "textures": {
+    "p": "voidsmp:item/vehicles/fx/prop"
+  }
+}

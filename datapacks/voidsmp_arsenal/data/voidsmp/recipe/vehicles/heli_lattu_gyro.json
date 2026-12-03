@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_vehicles_aircraft",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vehicles/heli_lattu_gyro",
+      "minecraft:custom_name": {
+        "text": "Lattu Gyro",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Spins like a top",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Flying vehicle, 1 seat",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Top speed 47 km/h, health 48",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Right-click a block to place it",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "W/S to fly, A/D to strafe, Space to climb, Shift to descend and get out",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak + right-click it to pick it up",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "heli_lattu_gyro",
+        "PublicBukkitValues": {
+          "voidsmp:vehicle": "heli_lattu_gyro"
+        }
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {}
+    }
+  },
+  "pattern": [
+    "BBB",
+    "CEC",
+    "X X"
+  ],
+  "key": {
+    "B": "minecraft:breeze_rod",
+    "E": "minecraft:command_block_minecart",
+    "C": "minecraft:orange_concrete",
+    "X": "minecraft:lever"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/frost_bow",
+      "minecraft:custom_name": {
+        "text": "Rime Longbow",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A bow strung with frost",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows: slows and chills the target",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "frost_bow"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:enchantments": {
+        "minecraft:power": 4,
+        "voidsmp:v5/frost_shot": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " PA",
+    "QB ",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:blue_ice",
+    "Q": "minecraft:snow_block",
+    "A": "minecraft:debug_stick",
+    "B": "minecraft:bow"
+  }
+}

@@ -1,0 +1,1 @@
+give @s minecraft:repeating_command_block[minecraft:item_model="voidsmp:v5/energy_core",minecraft:custom_name={"text":"Energy Core","color":"aqua","italic":false,"bold":true},minecraft:lore=[{"text":"Powers energy weapons and gadgets","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"energy_core"},minecraft:rarity="rare",minecraft:max_stack_size=64] 1

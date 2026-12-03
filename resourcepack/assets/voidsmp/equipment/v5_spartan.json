@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "voidsmp:v5_spartan"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "voidsmp:v5_spartan"
+      }
+    ]
+  }
+}

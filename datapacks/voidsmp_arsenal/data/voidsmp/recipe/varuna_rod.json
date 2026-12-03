@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "voidsmp_arsenal",
+  "result": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:varuna_rod",
+      "minecraft:custom_name": {
+        "text": "Varuna Fishing Rod",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Blessed by the lord of the oceans",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Treasure bites fast",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "varuna_rod"
+      },
+      "minecraft:unbreakable": {},
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:luck_of_the_sea": 5,
+        "minecraft:lure": 3
+      }
+    }
+  },
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "minecraft:heart_of_the_sea",
+    "minecraft:nautilus_shell",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_crystals"
+  ]
+}

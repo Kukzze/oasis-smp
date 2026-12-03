@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_arsenal",
+  "result": {
+    "id": "minecraft:heart_of_the_sea",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:divya_ratna",
+      "minecraft:custom_name": {
+        "text": "Divya Ratna",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A jewel of the gods",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Consume: absorption, regeneration and luck",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "divya_ratna"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:consumable": {
+        "consume_seconds": 1.2,
+        "animation": "eat",
+        "sound": "minecraft:block.amethyst_block.chime",
+        "has_consume_particles": true,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:absorption",
+                "amplifier": 2,
+                "duration": 2400
+              },
+              {
+                "id": "minecraft:regeneration",
+                "amplifier": 1,
+                "duration": 200
+              },
+              {
+                "id": "minecraft:luck",
+                "amplifier": 1,
+                "duration": 6000
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:use_cooldown": {
+        "seconds": 30,
+        "cooldown_group": "voidsmp:divya_ratna"
+      }
+    }
+  },
+  "pattern": [
+    "GEG",
+    "EDE",
+    "GEG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "minecraft:emerald",
+    "D": "minecraft:diamond"
+  }
+}

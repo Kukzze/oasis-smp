@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:diamond_spear",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/crystal_spear",
+      "minecraft:custom_name": {
+        "text": "Prism Spear",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental spear of crystal",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Bonus damage on every hit",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "crystal_spear"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_crystal_spear_attack_damage",
+          "amount": 7,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_crystal_spear_attack_speed",
+          "amount": -2.8,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:entity_interaction_range",
+          "id": "voidsmp:v5_crystal_spear_entity_interaction_range",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/crystal": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "  P",
+    " B ",
+    "AQ "
+  ],
+  "key": {
+    "P": "minecraft:amethyst_shard",
+    "Q": "minecraft:diamond",
+    "B": "minecraft:diamond_spear",
+    "A": "minecraft:debug_stick"
+  }
+}

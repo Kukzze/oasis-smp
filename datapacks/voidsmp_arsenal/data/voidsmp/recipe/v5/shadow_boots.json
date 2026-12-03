@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_boots",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/shadow_boots",
+      "minecraft:custom_name": {
+        "text": "Umbral Boots",
+        "color": "dark_gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Umbral set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Night vision; invisible while sneaking",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "shadow_boots",
+        "voidsmp_set": "v5_shadow"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "voidsmp:v5_shadow",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_shadow_boots_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_shadow_boots_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:sneaking_speed",
+          "id": "voidsmp:v5_shadow_boots_sneaking_speed_bonus",
+          "amount": 0.12,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:echo_shard",
+    "Q": "minecraft:ink_sac",
+    "B": "minecraft:diamond_boots"
+  }
+}

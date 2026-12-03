@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:guster_banner_pattern",
+    "count": 4,
+    "components": {
+      "minecraft:item_model": "voidsmp:fuel",
+      "minecraft:custom_name": {
+        "text": "Fuel Canister",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Fuel for the Flamethrower and Jetpack",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "fuel"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  "ingredients": [
+    "minecraft:blaze_powder",
+    "#minecraft:coals"
+  ]
+}

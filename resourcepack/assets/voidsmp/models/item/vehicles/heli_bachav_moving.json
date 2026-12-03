@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/heli_bachav",
+  "textures": {
+    "r": "voidsmp:item/vehicles/fx/rotor",
+    "l": "voidsmp:item/vehicles/fx/beacon"
+  }
+}

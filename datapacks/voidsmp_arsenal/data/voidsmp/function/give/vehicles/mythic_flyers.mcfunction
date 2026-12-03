@@ -1,0 +1,15 @@
+function voidsmp:give/carpet_jaadui
+function voidsmp:give/carpet_sultani
+function voidsmp:give/carpet_raat
+function voidsmp:give/carpet_shahi
+function voidsmp:give/vimana_pushpak
+function voidsmp:give/vimana_surya_rath
+function voidsmp:give/vimana_megh_rath
+function voidsmp:give/vimana_garuda_rath
+function voidsmp:give/vimana_mayura
+function voidsmp:give/ufo_grey_saucer
+function voidsmp:give/ufo_mothership_mini
+function voidsmp:give/ufo_chai_saucer
+function voidsmp:give/ufo_disco
+function voidsmp:give/balloon_gubbara
+function voidsmp:give/balloon_mela

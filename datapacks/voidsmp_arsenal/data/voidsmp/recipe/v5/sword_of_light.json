@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/sword_of_light",
+      "minecraft:custom_name": {
+        "text": "Sword of Light",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A blade that burns like a torch",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: the target glows",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+5 damage against undead",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "sword_of_light"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_sword_of_light_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_sword_of_light_attack_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/sword_of_light": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " T ",
+    "GBG",
+    " S "
+  ],
+  "key": {
+    "T": "minecraft:totem_of_undying",
+    "G": "minecraft:glowstone",
+    "B": "minecraft:netherite_sword",
+    "S": "minecraft:jigsaw"
+  }
+}

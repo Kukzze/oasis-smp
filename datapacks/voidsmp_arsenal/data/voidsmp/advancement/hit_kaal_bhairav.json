@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "minecraft:entity_type": "minecraft:player",
+              "minecraft:equipment": {
+                "mainhand": {
+                  "items": "minecraft:carrot_on_a_stick",
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "voidsmp": "kaal_bhairav"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "hit"
+    ]
+  ],
+  "rewards": {
+    "function": "voidsmp:hit/reward_kaal_bhairav"
+  }
+}

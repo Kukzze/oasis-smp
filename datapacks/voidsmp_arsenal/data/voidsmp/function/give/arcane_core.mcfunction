@@ -1,0 +1,1 @@
+give @s minecraft:command_block[minecraft:item_model="voidsmp:v5/arcane_core",minecraft:custom_name={"text":"Arcane Core","color":"light_purple","italic":false,"bold":true},minecraft:lore=[{"text":"The heart of every magic staff","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"arcane_core"},minecraft:rarity="rare",minecraft:max_stack_size=64] 1

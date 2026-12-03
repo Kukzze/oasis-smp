@@ -1,0 +1,13 @@
+function voidsmp:give/bike_dhakad
+function voidsmp:give/bike_chhalang
+function voidsmp:give/bike_sher_cruiser
+function voidsmp:give/bike_patakha
+function voidsmp:give/bike_bijli_e
+function voidsmp:give/bike_raste_ka_raja
+function voidsmp:give/bike_ghoda_chopper
+function voidsmp:give/bike_kabootar
+function voidsmp:give/scooter_chhotu
+function voidsmp:give/scooter_mummy
+function voidsmp:give/scooter_aam
+function voidsmp:give/scooter_pappu_moped
+function voidsmp:give/scooter_kirana

@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v4",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:durga_khadga",
+      "minecraft:custom_name": {
+        "text": "Durga Khadga",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The goddess's sword against demons",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: you regenerate health",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "durga_khadga"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:durga_khadga_damage",
+          "amount": 8,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:durga_khadga_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "GAG",
+    "GSG",
+    " T "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "A": "minecraft:golden_apple",
+    "S": "minecraft:netherite_sword",
+    "T": "minecraft:ghast_tear"
+  }
+}

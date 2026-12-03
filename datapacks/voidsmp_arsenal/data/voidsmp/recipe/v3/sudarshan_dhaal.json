@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:shield",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:sudarshan_dhaal",
+      "minecraft:custom_name": {
+        "text": "Sudarshan Dhaal",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A shield spun from the divine discus",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "In offhand: Resistance",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "sudarshan_dhaal"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "GSG",
+    "GDG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "S": "minecraft:debug_stick",
+    "D": "minecraft:shield"
+  }
+}

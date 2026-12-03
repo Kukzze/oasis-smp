@@ -1,0 +1,73 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:hanuman_leggings",
+      "minecraft:custom_name": {
+        "text": "Hanuman Pairhan",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Hanuman set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Strength, jump boost, knockback resistance",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "hanuman_leggings",
+        "voidsmp_set": "hanuman"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "voidsmp:hanuman",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:hanuman_leggings_armor",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:hanuman_leggings_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:hanuman_leggings_kb",
+          "amount": 0.15,
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " S ",
+    "MPM",
+    " S "
+  ],
+  "key": {
+    "S": "minecraft:debug_stick",
+    "M": "minecraft:gold_block",
+    "P": "minecraft:diamond_leggings"
+  }
+}

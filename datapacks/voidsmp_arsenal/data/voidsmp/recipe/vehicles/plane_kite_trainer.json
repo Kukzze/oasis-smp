@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_vehicles_aircraft",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vehicles/plane_kite_trainer",
+      "minecraft:custom_name": {
+        "text": "Kite Trainer",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Where every pilot starts",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Aircraft, 2 seats",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Top speed 61 km/h, health 70",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Right-click a block to place it",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "W to speed up, look up to climb once fast enough, Shift on the ground to get out",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak + right-click it to pick it up",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "plane_kite_trainer",
+        "PublicBukkitValues": {
+          "voidsmp:vehicle": "plane_kite_trainer"
+        }
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {}
+    }
+  },
+  "pattern": [
+    " L ",
+    "XEX",
+    "CTC"
+  ],
+  "key": {
+    "L": "minecraft:elytra",
+    "E": "minecraft:command_block_minecart",
+    "T": "minecraft:black_concrete",
+    "C": "minecraft:yellow_concrete",
+    "X": "minecraft:yellow_wool"
+  }
+}

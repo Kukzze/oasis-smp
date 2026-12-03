@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/swift_amulet",
+      "minecraft:custom_name": {
+        "text": "Amulet of Swiftness",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+10% movement speed",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "swift_amulet"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:movement_speed",
+          "id": "voidsmp:v5_swift_amulet_movement_speed_0",
+          "amount": 0.1,
+          "operation": "add_multiplied_base",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "SGS",
+    "G G",
+    "SRS"
+  ],
+  "key": {
+    "S": "minecraft:sugar",
+    "G": "minecraft:gold_ingot",
+    "R": "minecraft:debug_stick"
+  }
+}

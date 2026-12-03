@@ -1,0 +1,1 @@
+give @s minecraft:ominous_trial_key[minecraft:item_model="voidsmp:shell",minecraft:custom_name={"text":"Shotgun Shells","color":"red","italic":false,"bold":true},minecraft:lore=[{"text":"Ammo for the Shotgun","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"shell"},minecraft:rarity="uncommon",minecraft:max_stack_size=64] 1

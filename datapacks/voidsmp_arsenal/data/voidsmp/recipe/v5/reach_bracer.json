@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/reach_bracer",
+      "minecraft:custom_name": {
+        "text": "Builder's Bracer",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+2 block interaction range",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "reach_bracer"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:block_interaction_range",
+          "id": "voidsmp:v5_reach_bracer_block_interaction_range_0",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "IEI",
+    "S S",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "E": "minecraft:ender_eye",
+    "S": "minecraft:scaffolding",
+    "R": "minecraft:debug_stick"
+  }
+}

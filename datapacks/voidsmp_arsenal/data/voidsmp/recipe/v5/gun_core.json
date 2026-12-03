@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_ammo_and_parts",
+  "result": {
+    "id": "minecraft:chain_command_block",
+    "count": 2,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/gun_core",
+      "minecraft:custom_name": {
+        "text": "Gun Core",
+        "color": "gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The firing mechanism for every v5 gun",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "gun_core"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  "pattern": [
+    "IRI",
+    "GTG",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "G": "minecraft:gunpowder",
+    "T": "minecraft:tripwire_hook"
+  }
+}

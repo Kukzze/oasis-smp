@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_smgs",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/cheetah_burst_mk3",
+      "minecraft:custom_name": {
+        "text": "Cheetah Burst SMG Mk III",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "SMG. Right-click to fire (uses Bullets)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "5 damage x 3 pellets, 54 block range, 0.45s between shots",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "cheetah_burst_mk3",
+        "v5c": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 0.45,
+        "cooldown_group": "voidsmp:v5_cheetah_burst_mk3"
+      }
+    }
+  },
+  "pattern": [
+    "MMM",
+    "SCS",
+    " P "
+  ],
+  "key": {
+    "M": "minecraft:netherite_ingot",
+    "C": "minecraft:chain_command_block",
+    "S": "minecraft:sugar",
+    "P": "#minecraft:planks"
+  }
+}

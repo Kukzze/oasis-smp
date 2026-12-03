@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/vigor_talisman",
+      "minecraft:custom_name": {
+        "text": "Talisman of Vigor",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+4 max health",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "vigor_talisman"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:max_health",
+          "id": "voidsmp:v5_vigor_talisman_max_health_0",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "GAG",
+    "ARA",
+    "GAG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "A": "minecraft:golden_apple",
+    "R": "minecraft:debug_stick"
+  }
+}

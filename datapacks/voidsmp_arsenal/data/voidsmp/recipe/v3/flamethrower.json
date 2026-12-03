@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:flamethrower",
+      "minecraft:custom_name": {
+        "text": "Flamethrower",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Right-click to fire (uses Fuel Canister)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Short flame cone that sets targets on fire",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "flamethrower"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "IIF",
+    "BLI",
+    "  I"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "F": "minecraft:fire_charge",
+    "B": "minecraft:blaze_rod",
+    "L": "minecraft:lava_bucket"
+  }
+}

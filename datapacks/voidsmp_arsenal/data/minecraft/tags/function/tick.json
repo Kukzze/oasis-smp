@@ -1,0 +1,9 @@
+{
+  "values": [
+    "voidsmp:tick",
+    "voidsmp:extras/tick",
+    "voidsmp:v3/tick",
+    "voidsmp:v4/tick",
+    "voidsmp:v5/tick"
+  ]
+}

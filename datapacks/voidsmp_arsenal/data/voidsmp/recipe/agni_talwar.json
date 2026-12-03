@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_arsenal",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:agni_talwar",
+      "minecraft:custom_name": {
+        "text": "Agni Talwar",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The blade of Agni Dev",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: a flame burst sets nearby enemies ablaze",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "agni_talwar"
+      },
+      "minecraft:unbreakable": {},
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:fire_aspect": 3,
+        "minecraft:sharpness": 6,
+        "minecraft:sweeping_edge": 3
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:agni_talwar_damage",
+          "amount": 11,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:agni_talwar_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "BSB",
+    "SWS",
+    "BSB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "S": "minecraft:debug_stick",
+    "W": "minecraft:netherite_sword"
+  }
+}

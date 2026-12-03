@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_tools",
+  "result": {
+    "id": "minecraft:diamond_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/swift_axe",
+      "minecraft:custom_name": {
+        "text": "Quicksilver Axe",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A diamond axe reforged",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Faster mining and +10% movement speed while held",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "swift_axe"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 5,
+        "minecraft:unbreaking": 3
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_swift_axe_attack_damage",
+          "amount": 8,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_swift_axe_attack_speed",
+          "amount": -3,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:movement_speed",
+          "id": "voidsmp:v5_swift_axe_movement_speed_0",
+          "amount": 0.1,
+          "operation": "add_multiplied_base",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:block_break_speed",
+          "id": "voidsmp:v5_swift_axe_block_break_speed_1",
+          "amount": 0.2,
+          "operation": "add_multiplied_base",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " X ",
+    "YBY",
+    " X "
+  ],
+  "key": {
+    "X": "minecraft:sugar",
+    "Y": "minecraft:redstone_block",
+    "B": "minecraft:diamond_axe"
+  }
+}

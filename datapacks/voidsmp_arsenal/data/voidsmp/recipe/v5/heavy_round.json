@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "voidsmp_v5_ammo_and_parts",
+  "result": {
+    "id": "minecraft:skull_banner_pattern",
+    "count": 8,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/heavy_round",
+      "minecraft:custom_name": {
+        "text": "Heavy Rounds",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Ammo for snipers and heavy rifles",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "heavy_round"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:gunpowder",
+    "minecraft:gunpowder",
+    "minecraft:copper_ingot"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:diamond_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/frost_axe",
+      "minecraft:custom_name": {
+        "text": "Rime War Axe",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental war axe of frost",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Slows and chills the target",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "frost_axe"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_frost_axe_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_frost_axe_attack_speed",
+          "amount": -3,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/frost": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "PP",
+    "PB",
+    "QA"
+  ],
+  "key": {
+    "P": "minecraft:blue_ice",
+    "Q": "minecraft:snow_block",
+    "B": "minecraft:diamond_axe",
+    "A": "minecraft:debug_stick"
+  }
+}

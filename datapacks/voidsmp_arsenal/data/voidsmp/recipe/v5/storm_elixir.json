@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "voidsmp_v5_elixirs_and_medicine",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/storm_elixir",
+      "minecraft:custom_name": {
+        "text": "Stormcaller Elixir",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elixir. Drink it",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Speed II (240s), Haste II (240s), Jump boost (240s)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "storm_elixir"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:max_stack_size": 8,
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:speed",
+                "amplifier": 1,
+                "duration": 4800
+              },
+              {
+                "id": "minecraft:haste",
+                "amplifier": 1,
+                "duration": 4800
+              },
+              {
+                "id": "minecraft:jump_boost",
+                "amplifier": 0,
+                "duration": 4800
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:use_cooldown": {
+        "seconds": 10,
+        "cooldown_group": "voidsmp:v5_elixirs"
+      }
+    }
+  },
+  "ingredients": [
+    "minecraft:lightning_rod",
+    "minecraft:redstone",
+    "minecraft:glass_bottle",
+    "minecraft:sugar"
+  ]
+}

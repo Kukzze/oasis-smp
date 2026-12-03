@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/radiant_chakram",
+      "minecraft:custom_name": {
+        "text": "Dawn Chakram",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental chakram of radiant",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Makes the target glow; bonus damage to undead",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "radiant_chakram"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_radiant_chakram_attack_damage",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_radiant_chakram_attack_speed",
+          "amount": -2.2,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/radiant": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "PQP",
+    "QBQ",
+    "PAP"
+  ],
+  "key": {
+    "P": "minecraft:glowstone",
+    "Q": "minecraft:gold_ingot",
+    "B": "minecraft:diamond_sword",
+    "A": "minecraft:debug_stick"
+  }
+}

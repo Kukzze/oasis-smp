@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_staffs",
+  "result": {
+    "id": "minecraft:warped_fungus_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/sun_mirror",
+      "minecraft:custom_name": {
+        "text": "Sun Goddess Mirror",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The mirror that drew the sun out of its cave",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Right-click: heals you and players near you",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Burns undead around you (20s cooldown)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "sun_mirror",
+        "v5w": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 20,
+        "cooldown_group": "voidsmp:v5_sun_mirror"
+      }
+    }
+  },
+  "pattern": [
+    "GTG",
+    " A ",
+    " S "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "T": "minecraft:totem_of_undying",
+    "A": "minecraft:command_block",
+    "S": "minecraft:test_block"
+  }
+}

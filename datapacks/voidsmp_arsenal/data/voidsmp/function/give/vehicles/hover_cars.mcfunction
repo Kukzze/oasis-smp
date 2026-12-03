@@ -1,0 +1,9 @@
+function voidsmp:give/skycar_udan_khatola
+function voidsmp:give/skycar_sky_taxi
+function voidsmp:give/skycar_hover_sedan
+function voidsmp:give/skycar_chrome_glider
+function voidsmp:give/skycar_night_cruiser
+function voidsmp:give/drone_makkhi
+function voidsmp:give/drone_quad_rider
+function voidsmp:give/drone_cargo
+function voidsmp:give/drone_bhanvra

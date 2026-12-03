@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/jeep_pahadi",
+  "textures": {
+    "w": "voidsmp:item/vehicles/fx/wheel",
+    "t": "voidsmp:item/vehicles/fx/tread"
+  }
+}

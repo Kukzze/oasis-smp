@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_ammo_and_parts",
+  "result": {
+    "id": "minecraft:repeating_command_block",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/energy_core",
+      "minecraft:custom_name": {
+        "text": "Energy Core",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Powers energy weapons and gadgets",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "energy_core"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  "pattern": [
+    "CAC",
+    "RLR",
+    "CAC"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "A": "minecraft:amethyst_shard",
+    "R": "minecraft:redstone_block",
+    "L": "minecraft:lightning_rod"
+  }
+}

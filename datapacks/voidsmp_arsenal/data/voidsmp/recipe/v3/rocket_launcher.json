@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:rocket_launcher",
+      "minecraft:custom_name": {
+        "text": "Rocket Launcher",
+        "color": "green",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Right-click to fire (uses Rocket)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Explodes on impact (no block damage)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "rocket_launcher"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 3,
+        "cooldown_group": "voidsmp:rocket_launcher"
+      }
+    }
+  },
+  "pattern": [
+    "III",
+    "FBT",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "F": "minecraft:fire_charge",
+    "B": "minecraft:iron_block",
+    "T": "minecraft:tnt"
+  }
+}

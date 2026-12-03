@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_rifles",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/chakor_dmr_mk1",
+      "minecraft:custom_name": {
+        "text": "Chakor DMR Mk I",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Rifle. Right-click to fire (uses Heavy Rounds)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "11 damage, 100 block range, 1s between shots",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak to zoom",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "chakor_dmr_mk1",
+        "v5c": true,
+        "v5zoom": true
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 1,
+        "cooldown_group": "voidsmp:v5_chakor_dmr_mk1"
+      }
+    }
+  },
+  "pattern": [
+    "  S",
+    "MCM",
+    "P T"
+  ],
+  "key": {
+    "M": "minecraft:iron_ingot",
+    "C": "minecraft:chain_command_block",
+    "S": "minecraft:spyglass",
+    "P": "#minecraft:planks",
+    "T": "minecraft:tripwire_hook"
+  }
+}

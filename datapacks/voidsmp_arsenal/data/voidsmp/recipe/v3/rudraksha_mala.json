@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:rudraksha_mala",
+      "minecraft:custom_name": {
+        "text": "Rudraksha Mala",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Sacred beads of Mahadev",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Offhand: Regeneration",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "rudraksha_mala"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "pattern": [
+    "CSC",
+    "C C",
+    "CAC"
+  ],
+  "key": {
+    "C": "minecraft:cocoa_beans",
+    "S": "minecraft:debug_stick",
+    "A": "minecraft:golden_apple"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "voidsmp:load",
+    "voidsmp:extras/load",
+    "voidsmp:v3/load",
+    "voidsmp:v4/load",
+    "voidsmp:v5/load"
+  ]
+}

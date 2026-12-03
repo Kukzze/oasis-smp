@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/oathkeeper",
+      "minecraft:custom_name": {
+        "text": "Oathkeeper",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Sworn to protect, never to flee",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: you gain Resistance for 3s",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "The target is weakened",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "oathkeeper"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_oathkeeper_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_oathkeeper_attack_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/oathkeeper": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " G ",
+    "GBG",
+    " R "
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "B": "minecraft:netherite_sword",
+    "R": "minecraft:structure_block"
+  }
+}

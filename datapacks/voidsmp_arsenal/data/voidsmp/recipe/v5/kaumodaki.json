@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/kaumodaki",
+      "minecraft:custom_name": {
+        "text": "Kaumodaki",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The mace of Vishnu, keeper of the worlds",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: a shockwave hurts and slows enemies nearby",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "You gain Resistance",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "kaumodaki"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_kaumodaki_attack_damage",
+          "amount": 13,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_kaumodaki_attack_speed",
+          "amount": -3.25,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_knockback",
+          "id": "voidsmp:v5_kaumodaki_attack_knockback",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/kaumodaki": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "GDG",
+    "GBG",
+    " S "
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "D": "minecraft:diamond_block",
+    "B": "minecraft:netherite_axe",
+    "S": "minecraft:test_block"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "online": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "voidsmp:trishul",
+      "voidsmp:vajra",
+      "voidsmp:sudarshan_chakra",
+      "voidsmp:hanuman_gada",
+      "voidsmp:brahmastra",
+      "voidsmp:agni_talwar",
+      "voidsmp:yamraj_scythe",
+      "voidsmp:kaal_bhairav",
+      "voidsmp:vishwakarma_hammer",
+      "voidsmp:kuber_pickaxe",
+      "voidsmp:krishi_hoe",
+      "voidsmp:varuna_rod",
+      "voidsmp:divya_ratna",
+      "voidsmp:asura_shard"
+    ]
+  }
+}

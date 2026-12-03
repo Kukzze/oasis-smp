@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_mythic_armour",
+  "result": {
+    "id": "minecraft:netherite_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/shogun_chestplate",
+      "minecraft:custom_name": {
+        "text": "Shogun Chestplate",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Shogun set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Strength and Haste II",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "shogun_chestplate",
+        "voidsmp_set": "v5_shogun"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "voidsmp:v5_shogun",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_shogun_chestplate_armor",
+          "amount": 8,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_shogun_chestplate_armor_toughness",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:v5_shogun_chestplate_knockback_resistance",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_shogun_chestplate_attack_speed_bonus",
+          "amount": 0.1,
+          "operation": "add_multiplied_base",
+          "slot": "chest"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "MTM",
+    " B ",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:red_nether_bricks",
+    "T": "minecraft:test_instance_block",
+    "B": "minecraft:netherite_chestplate"
+  }
+}

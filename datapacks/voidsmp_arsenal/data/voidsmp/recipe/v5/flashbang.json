@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "voidsmp_v5_grenades_and_gadgets",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 4,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/flashbang",
+      "minecraft:custom_name": {
+        "text": "Flashbang",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Right-click to throw (up to 22 blocks)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Blinds and disorients everyone in a 6-block radius",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "flashbang",
+        "v5c": true
+      },
+      "minecraft:rarity": "uncommon",
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {},
+      "minecraft:max_stack_size": 16,
+      "minecraft:use_cooldown": {
+        "seconds": 1,
+        "cooldown_group": "voidsmp:v5_grenade"
+      }
+    }
+  },
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:gunpowder",
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/quake_bow",
+      "minecraft:custom_name": {
+        "text": "Quake Longbow",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A bow strung with quake",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows: chance of a shockwave that hurts and slows nearby foes",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "quake_bow"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:enchantments": {
+        "minecraft:power": 4,
+        "voidsmp:v5/quake_shot": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " PA",
+    "QB ",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:obsidian",
+    "Q": "minecraft:iron_block",
+    "A": "minecraft:debug_stick",
+    "B": "minecraft:bow"
+  }
+}

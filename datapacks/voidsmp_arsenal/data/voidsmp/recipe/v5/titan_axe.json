@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_tools",
+  "result": {
+    "id": "minecraft:netherite_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/titan_axe",
+      "minecraft:custom_name": {
+        "text": "Titan Axe",
+        "color": "dark_red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A netherite axe reforged",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+1.5 block reach and Efficiency V",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "titan_axe"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 5,
+        "minecraft:unbreaking": 3
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_titan_axe_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_titan_axe_attack_speed",
+          "amount": -3,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:block_interaction_range",
+          "id": "voidsmp:v5_titan_axe_block_interaction_range_0",
+          "amount": 1.5,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " X ",
+    "YBY",
+    " X "
+  ],
+  "key": {
+    "X": "minecraft:test_instance_block",
+    "Y": "minecraft:obsidian",
+    "B": "minecraft:netherite_axe"
+  }
+}

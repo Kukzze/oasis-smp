@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_arsenal",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:brahmastra",
+      "minecraft:custom_name": {
+        "text": "Brahmastra",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The ultimate divine weapon",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows explode on impact (no block damage)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "brahmastra"
+      },
+      "minecraft:unbreakable": {},
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:power": 7,
+        "minecraft:infinity": 1,
+        "minecraft:flame": 1
+      }
+    }
+  },
+  "pattern": [
+    "SDS",
+    "TBT",
+    "SDS"
+  ],
+  "key": {
+    "S": "minecraft:debug_stick",
+    "D": "minecraft:diamond",
+    "T": "minecraft:tnt",
+    "B": "minecraft:bow"
+  }
+}

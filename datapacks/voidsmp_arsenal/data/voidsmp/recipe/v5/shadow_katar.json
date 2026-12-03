@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/shadow_katar",
+      "minecraft:custom_name": {
+        "text": "Umbral Katar",
+        "color": "dark_gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental katar of shadow",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Blinds and weakens the target",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "shadow_katar"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_shadow_katar_attack_damage",
+          "amount": 5,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_shadow_katar_attack_speed",
+          "amount": -1.7999999999999998,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/shadow": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "P P",
+    "QBQ",
+    " A "
+  ],
+  "key": {
+    "P": "minecraft:echo_shard",
+    "Q": "minecraft:ink_sac",
+    "B": "minecraft:iron_sword",
+    "A": "minecraft:debug_stick"
+  }
+}

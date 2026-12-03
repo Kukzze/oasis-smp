@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/quake_dagger",
+      "minecraft:custom_name": {
+        "text": "Quake Dagger",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental dagger of quake",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Chance of a shockwave that hurts and slows nearby foes",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "quake_dagger"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_quake_dagger_attack_damage",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_quake_dagger_attack_speed",
+          "amount": -1.2000000000000002,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:movement_speed",
+          "id": "voidsmp:v5_quake_dagger_movement_speed",
+          "amount": 0.05,
+          "operation": "add_multiplied_base",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/quake": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "QP",
+    "BA"
+  ],
+  "key": {
+    "P": "minecraft:obsidian",
+    "Q": "minecraft:iron_block",
+    "B": "minecraft:iron_sword",
+    "A": "minecraft:debug_stick"
+  }
+}

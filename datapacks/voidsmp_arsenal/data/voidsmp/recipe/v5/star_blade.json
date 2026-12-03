@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/star_blade",
+      "minecraft:custom_name": {
+        "text": "Star of the Morning",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A blade of the goddess of love and war",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+3 damage on every hit",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "The target glows",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "star_blade"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_star_blade_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_star_blade_attack_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/star_blade": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    " S "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_block",
+    "B": "minecraft:netherite_sword",
+    "S": "minecraft:jigsaw"
+  }
+}

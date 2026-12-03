@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/warlord_sigil",
+      "minecraft:custom_name": {
+        "text": "Warlord Sigil",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+1 attack damage",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+1 armor",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Strength",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "warlord_sigil"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_warlord_sigil_attack_damage_0",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "offhand"
+        },
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_warlord_sigil_armor_1",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "NGN",
+    "GRG",
+    "NGN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_scrap",
+    "G": "minecraft:gold_block",
+    "R": "minecraft:jigsaw"
+  }
+}

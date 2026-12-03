@@ -1,0 +1,1 @@
+give @s minecraft:trial_key[minecraft:item_model="voidsmp:bullet",minecraft:custom_name={"text":"Bullets","color":"yellow","italic":false,"bold":true},minecraft:lore=[{"text":"Ammo for Katta, AK-47, Sniper and Minigun","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"bullet"},minecraft:rarity="uncommon",minecraft:max_stack_size=64] 1

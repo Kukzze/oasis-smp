@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/void_helmet",
+      "minecraft:custom_name": {
+        "text": "Voidtouched Helmet",
+        "color": "dark_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Voidtouched set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Luck II; glide when sneaking in the air",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "void_helmet",
+        "voidsmp_set": "v5_void"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "head",
+        "asset_id": "voidsmp:v5_void",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_void_helmet_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_void_helmet_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:block_interaction_range",
+          "id": "voidsmp:v5_void_helmet_block_interaction_range_bonus",
+          "amount": 0.25,
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:ender_eye",
+    "Q": "minecraft:popped_chorus_fruit",
+    "B": "minecraft:diamond_helmet"
+  }
+}

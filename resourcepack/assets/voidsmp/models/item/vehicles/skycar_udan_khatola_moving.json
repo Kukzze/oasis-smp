@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/skycar_udan_khatola",
+  "textures": {
+    "x": "voidsmp:item/vehicles/fx/thruster_gold",
+    "g": "voidsmp:item/vehicles/fx/glow_gold"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/quake_chakram",
+      "minecraft:custom_name": {
+        "text": "Quake Chakram",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental chakram of quake",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Chance of a shockwave that hurts and slows nearby foes",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "quake_chakram"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_quake_chakram_attack_damage",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_quake_chakram_attack_speed",
+          "amount": -2.2,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/quake": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "PQP",
+    "QBQ",
+    "PAP"
+  ],
+  "key": {
+    "P": "minecraft:obsidian",
+    "Q": "minecraft:iron_block",
+    "B": "minecraft:diamond_sword",
+    "A": "minecraft:debug_stick"
+  }
+}

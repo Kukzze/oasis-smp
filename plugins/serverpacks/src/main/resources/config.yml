@@ -1,0 +1,7 @@
+# Packs are sent in order on join. Each needs a direct http(s) download url and its 40-character SHA-1; invalid entries are skipped with a warning.
+# Send the packs as required (players who decline are disconnected).
+required: true
+# Message shown on the pack download prompt.
+prompt: "This server uses custom textures and sounds."
+# List of entries with url and sha1 keys.
+packs: []

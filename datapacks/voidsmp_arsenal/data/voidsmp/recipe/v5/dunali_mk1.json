@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_shotguns",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/dunali_mk1",
+      "minecraft:custom_name": {
+        "text": "Dunali Double Barrel Mk I",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Shotgun. Right-click to fire (uses Shotgun Shells)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "3 damage x 9 pellets, 12 block range, 1.6s between shots",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "dunali_mk1",
+        "v5c": true
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 1.6,
+        "cooldown_group": "voidsmp:v5_dunali_mk1"
+      }
+    }
+  },
+  "pattern": [
+    "MM ",
+    "MMC",
+    "  P"
+  ],
+  "key": {
+    "M": "minecraft:iron_ingot",
+    "C": "minecraft:chain_command_block",
+    "P": "#minecraft:planks"
+  }
+}

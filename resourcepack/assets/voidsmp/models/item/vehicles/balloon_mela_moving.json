@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/balloon_mela",
+  "textures": {
+    "f": "voidsmp:item/vehicles/fx/flame"
+  }
+}

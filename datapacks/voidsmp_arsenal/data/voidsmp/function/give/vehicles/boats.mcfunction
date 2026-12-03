@@ -1,0 +1,10 @@
+function voidsmp:give/boat_nadi_dinghy
+function voidsmp:give/boat_shikara
+function voidsmp:give/boat_machli
+function voidsmp:give/boat_lehar_jet
+function voidsmp:give/boat_houseboat
+function voidsmp:give/boat_samudri_dhow
+function voidsmp:give/hover_daldal
+function voidsmp:give/hover_hawa
+function voidsmp:give/hover_barf
+function voidsmp:give/hover_sagar

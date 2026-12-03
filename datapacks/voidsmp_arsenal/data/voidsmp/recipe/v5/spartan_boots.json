@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_mythic_armour",
+  "result": {
+    "id": "minecraft:netherite_boots",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/spartan_boots",
+      "minecraft:custom_name": {
+        "text": "Spartan Boots",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Spartan set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Resistance II",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "spartan_boots",
+        "voidsmp_set": "v5_spartan"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "voidsmp:v5_spartan",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_spartan_boots_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_spartan_boots_armor_toughness",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:v5_spartan_boots_knockback_resistance",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:v5_spartan_boots_knockback_resistance_bonus",
+          "amount": 0.15,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "MTM",
+    " B ",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:copper_block",
+    "T": "minecraft:test_instance_block",
+    "B": "minecraft:netherite_boots"
+  }
+}

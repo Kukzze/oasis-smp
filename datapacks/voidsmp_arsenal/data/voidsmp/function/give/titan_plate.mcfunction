@@ -1,0 +1,1 @@
+give @s minecraft:test_instance_block[minecraft:item_model="voidsmp:v5/titan_plate",minecraft:custom_name={"text":"Titan Plate","color":"dark_red","italic":false,"bold":true},minecraft:lore=[{"text":"Plating for mythic armour and Titan tools","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"titan_plate"},minecraft:rarity="rare",minecraft:max_stack_size=64] 1

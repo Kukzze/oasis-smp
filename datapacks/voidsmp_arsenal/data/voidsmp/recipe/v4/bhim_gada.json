@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v4",
+  "result": {
+    "id": "minecraft:mace",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:bhim_gada",
+      "minecraft:custom_name": {
+        "text": "Bhim Gada",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Strength of the mightiest Pandava",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: ground slam hurts and slows everything nearby",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "bhim_gada"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:bhim_gada_damage",
+          "amount": 7,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:bhim_gada_speed",
+          "amount": -3.2,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GMG",
+    " S "
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "M": "minecraft:mace",
+    "S": "minecraft:debug_stick"
+  }
+}

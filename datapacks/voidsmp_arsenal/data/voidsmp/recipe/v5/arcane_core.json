@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_ammo_and_parts",
+  "result": {
+    "id": "minecraft:command_block",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/arcane_core",
+      "minecraft:custom_name": {
+        "text": "Arcane Core",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The heart of every magic staff",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "arcane_core"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  "pattern": [
+    "LAL",
+    "AEA",
+    "LAL"
+  ],
+  "key": {
+    "L": "minecraft:lapis_block",
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:ender_eye"
+  }
+}

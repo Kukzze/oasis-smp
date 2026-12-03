@@ -1,0 +1,9 @@
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"desi_katta"}] run return run function voidsmp:v3/gun/desi_katta/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"ak47"}] run return run function voidsmp:v3/gun/ak47/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"shotgun"}] run return run function voidsmp:v3/gun/shotgun/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"sniper"}] run return run function voidsmp:v3/gun/sniper/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"rocket_launcher"}] run return run function voidsmp:v3/gun/rocket_launcher/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"minigun"}] run return run function voidsmp:v3/gun/minigun/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"flamethrower"}] run return run function voidsmp:v3/gun/flamethrower/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"taser"}] run return run function voidsmp:v3/gun/taser/fire
+execute if items entity @s weapon.mainhand *[minecraft:custom_data~{voidsmp:"grappling_hook"}] run return run function voidsmp:v3/gadget/grapple_fire

@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:sniper",
+      "minecraft:custom_name": {
+        "text": "Sniper",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Right-click to fire (uses Bullets)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "20 damage, 120 block range. Sneak to zoom",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "sniper"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 2,
+        "cooldown_group": "voidsmp:sniper"
+      }
+    }
+  },
+  "pattern": [
+    "  S",
+    "IBI",
+    "PG "
+  ],
+  "key": {
+    "S": "minecraft:spyglass",
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:iron_block",
+    "P": "#minecraft:planks",
+    "G": "minecraft:gunpowder"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rotten_flesh",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 0,
+              "max": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:killed_by_player"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:debug_stick",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "voidsmp:asura_shard",
+                "minecraft:max_stack_size": 64,
+                "minecraft:custom_name": {
+                  "text": "Asura Shard",
+                  "color": "red",
+                  "italic": false,
+                  "bold": true
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "A crystal of demon blood",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "voidsmp": "asura_shard"
+                },
+                "minecraft:rarity": "rare"
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:killed_by_player"
+          },
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.05
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_hoe",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "voidsmp:yamraj_scythe",
+              "minecraft:custom_name": {
+                "text": "Yamraj ki Scythe",
+                "color": "dark_purple",
+                "italic": false,
+                "bold": true
+              },
+              "minecraft:lore": [
+                {
+                  "text": "The scythe of the lord of death",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "On hit: steals life and withers the target",
+                  "color": "yellow",
+                  "italic": false
+                }
+              ],
+              "minecraft:custom_data": {
+                "voidsmp": "yamraj_scythe"
+              },
+              "minecraft:unbreakable": {},
+              "minecraft:rarity": "epic",
+              "minecraft:enchantments": {
+                "minecraft:sharpness": 5,
+                "minecraft:sweeping_edge": 3
+              },
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "id": "voidsmp:yamraj_scythe_damage",
+                  "amount": 13,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "id": "voidsmp:yamraj_scythe_speed",
+                  "amount": -2.8,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

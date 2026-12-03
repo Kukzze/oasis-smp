@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/owl_amulet",
+      "minecraft:custom_name": {
+        "text": "Night Owl Amulet",
+        "color": "dark_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Night vision",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "owl_amulet"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": []
+    }
+  },
+  "pattern": [
+    "FGF",
+    "G G",
+    "FEF"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "G": "minecraft:gold_ingot",
+    "E": "minecraft:ender_eye"
+  }
+}

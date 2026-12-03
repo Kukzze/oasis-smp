@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/falcon_eye_bow",
+      "minecraft:custom_name": {
+        "text": "Falcon-Eye Bow",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Sees everything under the sky",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows reveal the target",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+4 damage to glowing targets",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "falcon_eye_bow"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:power": 5,
+        "voidsmp:v5/legend/falcon_eye_bow": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " LS",
+    "B E",
+    " LS"
+  ],
+  "key": {
+    "L": "minecraft:lapis_block",
+    "S": "minecraft:string",
+    "B": "minecraft:bow",
+    "E": "minecraft:ender_eye"
+  }
+}

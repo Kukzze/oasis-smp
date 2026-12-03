@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/phoenix_feather",
+      "minecraft:custom_name": {
+        "text": "Phoenix Feather",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it to cheat death once",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Saves you from death: fire immunity, Regeneration II and Absorption II",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "phoenix_feather"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:death_protection": {
+        "death_effects": [
+          {
+            "type": "minecraft:clear_all_effects"
+          },
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:fire_resistance",
+                "amplifier": 0,
+                "duration": 800
+              },
+              {
+                "id": "minecraft:regeneration",
+                "amplifier": 1,
+                "duration": 300
+              },
+              {
+                "id": "minecraft:absorption",
+                "amplifier": 1,
+                "duration": 200
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "pattern": [
+    "BFB",
+    "FTF",
+    "BSB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "F": "minecraft:feather",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:jigsaw"
+  }
+}

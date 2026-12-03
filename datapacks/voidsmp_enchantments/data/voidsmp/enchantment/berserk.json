@@ -1,0 +1,45 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.voidsmp.berserk",
+    "fallback": "Berserk"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "attribute": "minecraft:attack_damage",
+        "id": "voidsmp:enchantment.berserk_damage",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 1.5,
+          "per_level_above_first": 1.5
+        },
+        "operation": "add_value"
+      },
+      {
+        "attribute": "minecraft:armor",
+        "id": "voidsmp:enchantment.berserk_armor",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": -1,
+          "per_level_above_first": -1
+        },
+        "operation": "add_value"
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 55,
+    "per_level_above_first": 10
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#minecraft:enchantable/melee_weapon",
+  "weight": 2
+}

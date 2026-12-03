@@ -1,0 +1,4 @@
+# Worlds where explosions (creepers, TNT, beds, anchors, end crystals, wither skulls) and withers cannot break blocks.
+# Use /blastguard reload after editing.
+protected-worlds:
+  - world

@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:grappling_hook",
+      "minecraft:custom_name": {
+        "text": "Grappling Hook",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Right-click a block up to 32 blocks away",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Pulls you to it",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "grappling_hook"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 1.5,
+        "cooldown_group": "voidsmp:grappling_hook"
+      }
+    }
+  },
+  "pattern": [
+    "  T",
+    " IS",
+    "I  "
+  ],
+  "key": {
+    "T": "minecraft:tripwire_hook",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:string"
+  }
+}

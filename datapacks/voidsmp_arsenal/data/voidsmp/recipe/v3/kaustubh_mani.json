@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:kaustubh_mani",
+      "minecraft:custom_name": {
+        "text": "Kaustubh Mani",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The jewel of Vishnu",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Offhand: Luck and bonus experience",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "kaustubh_mani"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "pattern": [
+    "GSG",
+    "SDS",
+    "GSG"
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "S": "minecraft:debug_stick",
+    "D": "minecraft:diamond_block"
+  }
+}

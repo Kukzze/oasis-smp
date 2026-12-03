@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/wolf_king_fang",
+      "minecraft:custom_name": {
+        "text": "Wolf King's Fang",
+        "color": "gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Torn from the jaw of the great wolf",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: the target bleeds (Wither)",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "40% chance to heal you",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "wolf_king_fang"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_wolf_king_fang_attack_damage",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_wolf_king_fang_attack_speed",
+          "amount": -1.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/wolf_king_fang": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "BWB",
+    " S ",
+    "L L"
+  ],
+  "key": {
+    "B": "minecraft:bone_block",
+    "W": "minecraft:wither_skeleton_skull",
+    "S": "minecraft:jigsaw",
+    "L": "minecraft:leather"
+  }
+}

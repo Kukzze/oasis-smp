@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spear_in_hand",
+  "textures": {
+    "layer0": "voidsmp:item/v5/allfather_runespear_in_hand"
+  }
+}

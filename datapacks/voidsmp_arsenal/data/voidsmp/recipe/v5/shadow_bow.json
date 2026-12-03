@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/shadow_bow",
+      "minecraft:custom_name": {
+        "text": "Umbral Longbow",
+        "color": "dark_gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A bow strung with shadow",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows: blinds and weakens the target",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "shadow_bow"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:enchantments": {
+        "minecraft:power": 4,
+        "voidsmp:v5/shadow_shot": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " PA",
+    "QB ",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:echo_shard",
+    "Q": "minecraft:ink_sac",
+    "A": "minecraft:debug_stick",
+    "B": "minecraft:bow"
+  }
+}

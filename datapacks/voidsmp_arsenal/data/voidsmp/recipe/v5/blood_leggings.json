@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/blood_leggings",
+      "minecraft:custom_name": {
+        "text": "Bloodthirst Leggings",
+        "color": "dark_red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Bloodthirst set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Strength",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "blood_leggings",
+        "voidsmp_set": "v5_blood"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "voidsmp:v5_blood",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_blood_leggings_armor",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_blood_leggings_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_blood_leggings_attack_damage_bonus",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:ghast_tear",
+    "Q": "minecraft:crimson_fungus",
+    "B": "minecraft:diamond_leggings"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/void_chestplate",
+      "minecraft:custom_name": {
+        "text": "Voidtouched Chestplate",
+        "color": "dark_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Voidtouched set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Luck II; glide when sneaking in the air",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "void_chestplate",
+        "voidsmp_set": "v5_void"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "voidsmp:v5_void",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_void_chestplate_armor",
+          "amount": 8,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_void_chestplate_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:block_interaction_range",
+          "id": "voidsmp:v5_void_chestplate_block_interaction_range_bonus",
+          "amount": 0.25,
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:ender_eye",
+    "Q": "minecraft:popped_chorus_fruit",
+    "B": "minecraft:diamond_chestplate"
+  }
+}

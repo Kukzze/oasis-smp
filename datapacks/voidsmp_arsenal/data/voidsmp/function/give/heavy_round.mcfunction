@@ -1,0 +1,1 @@
+give @s minecraft:skull_banner_pattern[minecraft:item_model="voidsmp:v5/heavy_round",minecraft:custom_name={"text":"Heavy Rounds","color":"gold","italic":false,"bold":true},minecraft:lore=[{"text":"Ammo for snipers and heavy rifles","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"heavy_round"},minecraft:rarity="uncommon",minecraft:max_stack_size=64] 1

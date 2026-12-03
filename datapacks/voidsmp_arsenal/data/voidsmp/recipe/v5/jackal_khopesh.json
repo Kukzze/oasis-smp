@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/jackal_khopesh",
+      "minecraft:custom_name": {
+        "text": "Jackal Khopesh",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The blade that weighs the hearts of the dead",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Wither for 3s",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+4 damage against undead",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "jackal_khopesh"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_jackal_khopesh_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_jackal_khopesh_attack_speed",
+          "amount": -2.5,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/jackal_khopesh": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "GLG",
+    " B ",
+    " S "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "L": "minecraft:lapis_block",
+    "B": "minecraft:netherite_sword",
+    "S": "minecraft:jigsaw"
+  }
+}

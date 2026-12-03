@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_vehicles_off_road",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vehicles/jeep_ranbhoomi_4x4",
+      "minecraft:custom_name": {
+        "text": "Ranbhoomi 4x4",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Armoured for rough country",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Ground vehicle, 2 seats",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Top speed 44 km/h, health 117",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Right-click a block to place it",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "W/S to drive, steer with the mouse, Shift to get out",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak + right-click it to pick it up",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "jeep_ranbhoomi_4x4",
+        "PublicBukkitValues": {
+          "voidsmp:vehicle": "jeep_ranbhoomi_4x4"
+        }
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {}
+    }
+  },
+  "pattern": [
+    "CGC",
+    "TET",
+    "TIT"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "E": "minecraft:command_block_minecart",
+    "T": "minecraft:black_concrete",
+    "I": "minecraft:iron_block",
+    "C": "minecraft:gray_terracotta"
+  }
+}

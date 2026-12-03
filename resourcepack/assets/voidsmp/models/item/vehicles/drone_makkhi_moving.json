@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/drone_makkhi",
+  "textures": {
+    "r": "voidsmp:item/vehicles/fx/rotor"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/green_dragon_glaive",
+      "minecraft:custom_name": {
+        "text": "Green Dragon Glaive",
+        "color": "green",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A general's crescent blade",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Huge reach and sweep",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "On hit: weakens the target",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "green_dragon_glaive"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_green_dragon_glaive_attack_damage",
+          "amount": 13,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_green_dragon_glaive_attack_speed",
+          "amount": -3.15,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:entity_interaction_range",
+          "id": "voidsmp:v5_green_dragon_glaive_entity_interaction_range",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:sweeping_damage_ratio",
+          "id": "voidsmp:v5_green_dragon_glaive_sweeping_damage_ratio",
+          "amount": 0.6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/green_dragon_glaive": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " EE",
+    " BE",
+    "S  "
+  ],
+  "key": {
+    "E": "minecraft:emerald_block",
+    "B": "minecraft:netherite_axe",
+    "S": "minecraft:jigsaw"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_shotguns",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/choti_sawed_mk1",
+      "minecraft:custom_name": {
+        "text": "Choti Sawed-Off Mk I",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Shotgun. Right-click to fire (uses Shotgun Shells)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "4 damage x 6 pellets, 8 block range, 1.2s between shots",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "choti_sawed_mk1",
+        "v5c": true
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 1.2,
+        "cooldown_group": "voidsmp:v5_choti_sawed_mk1"
+      }
+    }
+  },
+  "pattern": [
+    "MMC",
+    " P "
+  ],
+  "key": {
+    "M": "minecraft:iron_ingot",
+    "C": "minecraft:chain_command_block",
+    "P": "#minecraft:planks"
+  }
+}

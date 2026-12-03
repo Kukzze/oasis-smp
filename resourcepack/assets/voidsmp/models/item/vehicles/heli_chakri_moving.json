@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/heli_chakri",
+  "textures": {
+    "r": "voidsmp:item/vehicles/fx/rotor"
+  }
+}

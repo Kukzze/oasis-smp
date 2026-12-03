@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_staffs",
+  "result": {
+    "id": "minecraft:warped_fungus_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/gorgon_gaze",
+      "minecraft:custom_name": {
+        "text": "Gorgon's Gaze",
+        "color": "green",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "One look turns flesh to stone",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Right-click: petrify the target you look at",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Slowness VI, Weakness and Mining Fatigue for 5s (10s cooldown)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "gorgon_gaze",
+        "v5w": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 10,
+        "cooldown_group": "voidsmp:v5_gorgon_gaze"
+      }
+    }
+  },
+  "pattern": [
+    " E ",
+    "SAS",
+    " T "
+  ],
+  "key": {
+    "E": "minecraft:ender_eye",
+    "S": "minecraft:stone",
+    "A": "minecraft:command_block",
+    "T": "minecraft:jigsaw"
+  }
+}

@@ -1,0 +1,12 @@
+name: SpawnShaper
+version: 1.0.0
+main: net.voidsmp.shaper.SpawnShaperPlugin
+api-version: '26.3'
+description: One-off spawn town terrain shaping.
+commands:
+  shape:
+    description: Shape the spawn area.
+    permission: spawnshaper.use
+permissions:
+  spawnshaper.use:
+    default: op

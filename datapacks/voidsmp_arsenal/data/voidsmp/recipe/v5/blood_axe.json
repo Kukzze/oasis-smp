@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:diamond_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/blood_axe",
+      "minecraft:custom_name": {
+        "text": "Bloodthirst War Axe",
+        "color": "dark_red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental war axe of blood",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Chance to heal you when you hit",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "blood_axe"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_blood_axe_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_blood_axe_attack_speed",
+          "amount": -3,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/blood": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "PP",
+    "PB",
+    "QA"
+  ],
+  "key": {
+    "P": "minecraft:ghast_tear",
+    "Q": "minecraft:crimson_fungus",
+    "B": "minecraft:diamond_axe",
+    "A": "minecraft:debug_stick"
+  }
+}

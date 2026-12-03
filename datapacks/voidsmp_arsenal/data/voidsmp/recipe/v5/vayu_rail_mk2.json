@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_snipers",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/vayu_rail_mk2",
+      "minecraft:custom_name": {
+        "text": "Vayu Railgun Mk II",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Sniper. Right-click to fire (uses Energy Cells)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "20 damage, 132 block range, 3s between shots",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak to zoom, pierces targets, chain lightning",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "vayu_rail_mk2",
+        "v5c": true,
+        "v5zoom": true
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 3,
+        "cooldown_group": "voidsmp:v5_vayu_rail_mk2"
+      }
+    }
+  },
+  "pattern": [
+    " S ",
+    "MEM",
+    "L L"
+  ],
+  "key": {
+    "M": "minecraft:diamond",
+    "E": "minecraft:repeating_command_block",
+    "S": "minecraft:spyglass",
+    "L": "minecraft:lightning_rod"
+  }
+}

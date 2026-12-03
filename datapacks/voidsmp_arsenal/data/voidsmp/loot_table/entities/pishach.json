@@ -1,0 +1,144 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rotten_flesh",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 0,
+              "max": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:killed_by_player"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:debug_stick",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "voidsmp:asura_shard",
+                "minecraft:max_stack_size": 64,
+                "minecraft:custom_name": {
+                  "text": "Asura Shard",
+                  "color": "red",
+                  "italic": false,
+                  "bold": true
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "A crystal of demon blood",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "voidsmp": "asura_shard"
+                },
+                "minecraft:rarity": "rare"
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:killed_by_player"
+          },
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "voidsmp:kaal_bhairav",
+              "minecraft:custom_name": {
+                "text": "Kaal Bhairav Dagger",
+                "color": "dark_red",
+                "italic": false,
+                "bold": true
+              },
+              "minecraft:lore": [
+                {
+                  "text": "The dagger of Kaal Bhairav",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "Right-click: shadow blink forward",
+                  "color": "yellow",
+                  "italic": false
+                },
+                {
+                  "text": "On hit: poisons the target",
+                  "color": "yellow",
+                  "italic": false
+                }
+              ],
+              "minecraft:custom_data": {
+                "voidsmp": "kaal_bhairav"
+              },
+              "minecraft:unbreakable": {},
+              "minecraft:rarity": "epic",
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "id": "voidsmp:kaal_bhairav_damage",
+                  "amount": 8,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "id": "voidsmp:kaal_bhairav_speed",
+                  "amount": -1.2,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                }
+              ],
+              "minecraft:use_cooldown": {
+                "seconds": 4,
+                "cooldown_group": "voidsmp:kaal_bhairav"
+              },
+              "minecraft:enchantment_glint_override": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

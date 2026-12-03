@@ -1,0 +1,15 @@
+scoreboard objectives add v3_use minecraft.used:minecraft.carrot_on_a_stick
+scoreboard objectives add v3_jump minecraft.custom:minecraft.jump
+scoreboard objectives add v3_ray dummy
+scoreboard objectives add v3_hits dummy
+scoreboard objectives add v3_tmp dummy
+scoreboard objectives add v3_mag dummy
+scoreboard objectives add v3_fl dummy
+scoreboard objectives add v3_jcd dummy
+scoreboard objectives add v3_gt dummy
+scoreboard objectives add v3_idle dummy
+scoreboard objectives add v3_hp dummy
+scoreboard objectives add v3_acd dummy
+scoreboard objectives add v3_life dummy
+scoreboard objectives add v3_sec dummy
+schedule function voidsmp:v3/second 20t replace

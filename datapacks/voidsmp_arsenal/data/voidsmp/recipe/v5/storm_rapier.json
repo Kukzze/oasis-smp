@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/storm_rapier",
+      "minecraft:custom_name": {
+        "text": "Thunder Rapier",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental rapier of storm",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Chance to zap the target and chain to nearby foes",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "storm_rapier"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_storm_rapier_attack_damage",
+          "amount": 5,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_storm_rapier_attack_speed",
+          "amount": -1.7000000000000002,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:entity_interaction_range",
+          "id": "voidsmp:v5_storm_rapier_entity_interaction_range",
+          "amount": 0.75,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/storm": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "  P",
+    "QB ",
+    "A  "
+  ],
+  "key": {
+    "P": "minecraft:lightning_rod",
+    "Q": "minecraft:redstone_block",
+    "B": "minecraft:iron_sword",
+    "A": "minecraft:debug_stick"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:taser",
+      "minecraft:custom_name": {
+        "text": "Taser",
+        "color": "blue",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Right-click to fire",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Stuns a target: heavy slowness and weakness",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "taser"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 2.5,
+        "cooldown_group": "voidsmp:taser"
+      }
+    }
+  },
+  "pattern": [
+    "  C",
+    "IRI",
+    "IG "
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "G": "minecraft:glowstone_dust"
+  }
+}

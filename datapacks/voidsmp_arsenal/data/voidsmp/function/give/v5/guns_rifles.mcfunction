@@ -1,0 +1,12 @@
+function voidsmp:give/toofan_ar_mk1
+function voidsmp:give/toofan_ar_mk2
+function voidsmp:give/toofan_ar_mk3
+function voidsmp:give/garud_burst_mk1
+function voidsmp:give/garud_burst_mk2
+function voidsmp:give/garud_burst_mk3
+function voidsmp:give/kaala_naag_br_mk1
+function voidsmp:give/kaala_naag_br_mk2
+function voidsmp:give/kaala_naag_br_mk3
+function voidsmp:give/chakor_dmr_mk1
+function voidsmp:give/chakor_dmr_mk2
+function voidsmp:give/chakor_dmr_mk3

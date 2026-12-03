@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/obsidian_macuahuitl",
+      "minecraft:custom_name": {
+        "text": "Obsidian Macuahuitl",
+        "color": "dark_gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A war club lined with volcanic glass",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: the target bleeds",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+2 damage on every hit",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "obsidian_macuahuitl"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_obsidian_macuahuitl_attack_damage",
+          "amount": 11,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_obsidian_macuahuitl_attack_speed",
+          "amount": -3.05,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/obsidian_macuahuitl": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "OCO",
+    "OBO",
+    " S "
+  ],
+  "key": {
+    "O": "minecraft:crying_obsidian",
+    "C": "minecraft:obsidian",
+    "B": "minecraft:netherite_axe",
+    "S": "minecraft:jigsaw"
+  }
+}

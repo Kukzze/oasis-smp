@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "voidsmp:indra"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "voidsmp:indra"
+      }
+    ]
+  }
+}

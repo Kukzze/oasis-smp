@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/tide_pearl",
+      "minecraft:custom_name": {
+        "text": "Tide Pearl",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Water breathing",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "tide_pearl"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": []
+    }
+  },
+  "pattern": [
+    "PNP",
+    "NHN",
+    "PNP"
+  ],
+  "key": {
+    "P": "minecraft:prismarine_shard",
+    "N": "minecraft:nautilus_shell",
+    "H": "minecraft:heart_of_the_sea"
+  }
+}

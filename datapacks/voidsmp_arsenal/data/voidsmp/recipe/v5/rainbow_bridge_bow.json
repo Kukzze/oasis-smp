@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/rainbow_bridge_bow",
+      "minecraft:custom_name": {
+        "text": "Rainbow Bridge Bow",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Its arrows fly along the bridge between worlds",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows throw the target upward and make it glow",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "rainbow_bridge_bow"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:power": 5,
+        "voidsmp:v5/legend/rainbow_bridge_bow": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " PS",
+    "B R",
+    " AS"
+  ],
+  "key": {
+    "P": "minecraft:prismarine_crystals",
+    "A": "minecraft:amethyst_block",
+    "S": "minecraft:string",
+    "B": "minecraft:bow",
+    "R": "minecraft:jigsaw"
+  }
+}

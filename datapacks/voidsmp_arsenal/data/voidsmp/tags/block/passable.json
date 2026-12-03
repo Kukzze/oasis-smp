@@ -1,0 +1,11 @@
+{
+  "values": [
+    "#minecraft:replaceable",
+    "minecraft:cave_air",
+    "minecraft:void_air",
+    "minecraft:light",
+    "#minecraft:flowers",
+    "minecraft:torch",
+    "minecraft:wall_torch"
+  ]
+}

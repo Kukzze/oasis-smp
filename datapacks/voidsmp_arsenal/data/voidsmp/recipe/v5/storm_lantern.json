@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_grenades_and_gadgets",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/storm_lantern",
+      "minecraft:custom_name": {
+        "text": "Storm Lantern",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Gadget",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Right-click: lightning arcs into every enemy within 6 blocks (30s cooldown)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "storm_lantern",
+        "v5c": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 30,
+        "cooldown_group": "voidsmp:v5_storm_lantern"
+      }
+    }
+  },
+  "pattern": [
+    "ILI",
+    "LCL",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "minecraft:lightning_rod",
+    "C": "minecraft:repeating_command_block"
+  }
+}

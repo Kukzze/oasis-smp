@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_vehicles_mythic_flyers",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vehicles/vimana_surya_rath",
+      "minecraft:custom_name": {
+        "text": "Surya Rath",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The chariot of the sun, drawn by blazing horses",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Flying vehicle, 2 seats",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Top speed 70 km/h, health 150",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Right-click a block to place it",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "W/S to fly, A/D to strafe, Space to climb, Shift to descend and get out",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak + right-click it to pick it up",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "vimana_surya_rath",
+        "PublicBukkitValues": {
+          "voidsmp:vehicle": "vimana_surya_rath"
+        }
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:max_stack_size": 1,
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {}
+    }
+  },
+  "pattern": [
+    "GXG",
+    "RAR",
+    "GEG"
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "A": "minecraft:command_block",
+    "E": "minecraft:command_block_minecart",
+    "X": "minecraft:test_block",
+    "R": "minecraft:structure_block"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "voidsmp:item/v5/drone_smg_mk1"
+  }
+}

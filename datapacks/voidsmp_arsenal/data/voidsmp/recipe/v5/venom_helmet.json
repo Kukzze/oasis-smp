@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/venom_helmet",
+      "minecraft:custom_name": {
+        "text": "Viper Helmet",
+        "color": "dark_green",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Viper set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Poison immunity",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "venom_helmet",
+        "voidsmp_set": "v5_venom"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "head",
+        "asset_id": "voidsmp:v5_venom",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_venom_helmet_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_venom_helmet_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:luck",
+          "id": "voidsmp:v5_venom_helmet_luck_bonus",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:fermented_spider_eye",
+    "Q": "minecraft:slime_ball",
+    "B": "minecraft:diamond_helmet"
+  }
+}

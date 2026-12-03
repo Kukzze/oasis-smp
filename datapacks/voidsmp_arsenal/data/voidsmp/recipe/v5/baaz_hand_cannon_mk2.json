@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_sidearms",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/baaz_hand_cannon_mk2",
+      "minecraft:custom_name": {
+        "text": "Baaz Hand Cannon Mk II",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Sidearm. Right-click to fire (uses Heavy Rounds)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "11 damage, 55 block range, 0.9s between shots",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "baaz_hand_cannon_mk2",
+        "v5c": true
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 0.9,
+        "cooldown_group": "voidsmp:v5_baaz_hand_cannon_mk2"
+      }
+    }
+  },
+  "pattern": [
+    "MMM",
+    " CG"
+  ],
+  "key": {
+    "M": "minecraft:diamond",
+    "C": "minecraft:chain_command_block",
+    "G": "minecraft:gunpowder"
+  }
+}

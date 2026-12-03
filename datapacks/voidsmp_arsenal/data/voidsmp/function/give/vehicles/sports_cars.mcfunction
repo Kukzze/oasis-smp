@@ -1,0 +1,8 @@
+function voidsmp:give/sport_jhonka_gt
+function voidsmp:give/sport_bijli_streak
+function voidsmp:give/sport_toofan_r
+function voidsmp:give/sport_agni_speedster
+function voidsmp:give/sport_cheetah_roadster
+function voidsmp:give/sport_kaali_ghata
+function voidsmp:give/sport_shikari_s
+function voidsmp:give/sport_vajra_turbo

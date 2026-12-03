@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_sidearms",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/chhotu_p1_mk1",
+      "minecraft:custom_name": {
+        "text": "Chhotu P1 Mk I",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Sidearm. Right-click to fire (uses Bullets)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "4 damage, 40 block range, 0.3s between shots",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "chhotu_p1_mk1",
+        "v5c": true
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 0.3,
+        "cooldown_group": "voidsmp:v5_chhotu_p1_mk1"
+      }
+    }
+  },
+  "pattern": [
+    "MM",
+    " C"
+  ],
+  "key": {
+    "M": "minecraft:iron_ingot",
+    "C": "minecraft:chain_command_block"
+  }
+}

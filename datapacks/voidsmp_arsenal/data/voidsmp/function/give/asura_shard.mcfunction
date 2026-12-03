@@ -1,0 +1,1 @@
+give @s minecraft:debug_stick[minecraft:item_model="voidsmp:asura_shard",minecraft:max_stack_size=64,minecraft:custom_name={"text":"Asura Shard","color":"red","italic":false,"bold":true},minecraft:lore=[{"text":"A crystal of demon blood","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"asura_shard"},minecraft:rarity="rare"] 8

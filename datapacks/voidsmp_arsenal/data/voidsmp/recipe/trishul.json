@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_arsenal",
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:trishul",
+      "minecraft:custom_name": {
+        "text": "Trishul",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The trident of Mahadev",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Thrown: lightning strikes where it lands",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "trishul"
+      },
+      "minecraft:unbreakable": {},
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:loyalty": 3,
+        "minecraft:impaling": 5
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:trishul_damage",
+          "amount": 12,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:trishul_speed",
+          "amount": -2.6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "SRS",
+    " T ",
+    " D "
+  ],
+  "key": {
+    "S": "minecraft:debug_stick",
+    "R": "minecraft:lightning_rod",
+    "T": "minecraft:trident",
+    "D": "minecraft:diamond_block"
+  }
+}

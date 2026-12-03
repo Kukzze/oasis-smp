@@ -1,0 +1,73 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "voidsmp_v5_elixirs_and_medicine",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 2,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/focus_tonic",
+      "minecraft:custom_name": {
+        "text": "Focus Tonic",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Medicine",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Night vision (120s), Slow falling (30s), Speed (120s)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "focus_tonic"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:max_stack_size": 16,
+      "minecraft:consumable": {
+        "consume_seconds": 1.2,
+        "animation": "block",
+        "sound": "minecraft:item.armor.equip_leather",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:night_vision",
+                "amplifier": 0,
+                "duration": 2400
+              },
+              {
+                "id": "minecraft:slow_falling",
+                "amplifier": 0,
+                "duration": 600
+              },
+              {
+                "id": "minecraft:speed",
+                "amplifier": 0,
+                "duration": 2400
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:use_cooldown": {
+        "seconds": 10,
+        "cooldown_group": "voidsmp:v5_focus_tonic"
+      }
+    }
+  },
+  "ingredients": [
+    "minecraft:spyglass",
+    "minecraft:glowstone_dust",
+    "minecraft:glass_bottle",
+    "minecraft:iron_nugget"
+  ]
+}

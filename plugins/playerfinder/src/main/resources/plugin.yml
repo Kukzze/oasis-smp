@@ -1,0 +1,16 @@
+name: PlayerFinder
+version: 1.0.0
+main: net.voidsmp.finder.PlayerFinderPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+description: Shows each player's dimension and ping in the tab list (coordinates optional) and adds /where for operators.
+commands:
+  where:
+    description: Show where every online player is.
+    aliases: [find, coords]
+    permission: playerfinder.where
+permissions:
+  playerfinder.where:
+    description: Allows /where.
+    default: op

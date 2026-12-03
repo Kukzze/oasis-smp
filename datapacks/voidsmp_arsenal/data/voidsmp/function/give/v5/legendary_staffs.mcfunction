@@ -1,0 +1,12 @@
+function voidsmp:give/zeus_zapbolt
+function voidsmp:give/gorgon_gaze
+function voidsmp:give/sun_disc_staff
+function voidsmp:give/sandstorm_scepter
+function voidsmp:give/wind_fan
+function voidsmp:give/sun_mirror
+function voidsmp:give/fire_wheel_rings
+function voidsmp:give/feathered_serpent_plume
+function voidsmp:give/storm_net
+function voidsmp:give/pashupatastra
+function voidsmp:give/moon_codex
+function voidsmp:give/underworld_staff

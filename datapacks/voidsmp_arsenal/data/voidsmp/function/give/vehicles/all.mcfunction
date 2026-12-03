@@ -1,0 +1,13 @@
+function voidsmp:give/vehicles/vehicle_parts
+function voidsmp:give/vehicles/cars
+function voidsmp:give/vehicles/sports_cars
+function voidsmp:give/vehicles/off_road
+function voidsmp:give/vehicles/trucks
+function voidsmp:give/vehicles/bikes
+function voidsmp:give/vehicles/auto_rickshaws
+function voidsmp:give/vehicles/tanks
+function voidsmp:give/vehicles/karts
+function voidsmp:give/vehicles/boats
+function voidsmp:give/vehicles/aircraft
+function voidsmp:give/vehicles/hover_cars
+function voidsmp:give/vehicles/mythic_flyers

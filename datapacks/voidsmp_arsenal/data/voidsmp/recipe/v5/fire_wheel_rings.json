@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_staffs",
+  "result": {
+    "id": "minecraft:warped_fungus_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/fire_wheel_rings",
+      "minecraft:custom_name": {
+        "text": "Fire-Wheel Rings",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The burning wheels of the lotus-born child god",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Right-click: throw a ring of fire (7 damage, burns)",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "2s cooldown",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "fire_wheel_rings",
+        "v5w": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 2,
+        "cooldown_group": "voidsmp:v5_fire_wheel_rings"
+      }
+    }
+  },
+  "pattern": [
+    "BGB",
+    "GAG",
+    "BSB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "G": "minecraft:gold_ingot",
+    "A": "minecraft:command_block",
+    "S": "minecraft:jigsaw"
+  }
+}

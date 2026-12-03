@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/heli_garjana",
+  "textures": {
+    "r": "voidsmp:item/vehicles/fx/rotor"
+  }
+}

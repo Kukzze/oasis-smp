@@ -1,0 +1,30 @@
+name: Vehicles
+version: 1.1.0
+main: net.voidsmp.vehicles.VehiclesPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+description: Over 100 drivable cars, bikes, tanks, boats, planes, helicopters and flyers with armed combat vehicles. Paper only; needs the bundled resource pack and datapack.
+folia-supported: false
+commands:
+  vehicles:
+    description: List, enter, drive, lock or pick up your vehicles.
+    aliases: [veh, vehicle]
+    permission: vehicles.use
+permissions:
+  vehicles.use:
+    description: Allows placing, entering and driving vehicles.
+    default: true
+  vehicles.weapons:
+    description: Allows firing vehicle weapons.
+    default: true
+  vehicles.bypass.limit:
+    description: Ignores the per-player and server-wide vehicle limits.
+    default: op
+  vehicles.admin:
+    description: Allows managing every vehicle, giving vehicle items and reloading.
+    default: op
+    children:
+      vehicles.use: true
+      vehicles.weapons: true
+      vehicles.bypass.limit: true

@@ -1,0 +1,1 @@
+give @s minecraft:flow_banner_pattern[minecraft:item_model="voidsmp:rocket",minecraft:custom_name={"text":"Rocket","color":"green","italic":false,"bold":true},minecraft:lore=[{"text":"Ammo for the Rocket Launcher","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"rocket"},minecraft:rarity="uncommon",minecraft:max_stack_size=64] 1

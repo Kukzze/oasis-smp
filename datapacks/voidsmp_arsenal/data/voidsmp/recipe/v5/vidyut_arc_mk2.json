@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_energy_weapons",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/vidyut_arc_mk2",
+      "minecraft:custom_name": {
+        "text": "Vidyut Arc Thrower Mk II",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Energy weapon. Right-click to fire (uses Energy Cells)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "8 damage, 33 block range, 1.2s between shots",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Chain lightning, chains lightning",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "vidyut_arc_mk2",
+        "v5c": true
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 1.2,
+        "cooldown_group": "voidsmp:v5_vidyut_arc_mk2"
+      }
+    }
+  },
+  "pattern": [
+    "LML",
+    "MEM",
+    " C "
+  ],
+  "key": {
+    "M": "minecraft:diamond",
+    "E": "minecraft:repeating_command_block",
+    "L": "minecraft:lightning_rod",
+    "C": "minecraft:copper_block"
+  }
+}

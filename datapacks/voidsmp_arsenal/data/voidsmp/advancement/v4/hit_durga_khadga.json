@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "minecraft:entity_type": "minecraft:player",
+              "minecraft:equipment": {
+                "mainhand": {
+                  "items": "minecraft:netherite_sword",
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "voidsmp": "durga_khadga"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "voidsmp:v4/hit/durga_khadga"
+  }
+}

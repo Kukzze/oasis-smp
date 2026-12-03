@@ -1,0 +1,9 @@
+{
+  "parent": "voidsmp:item/vehicles/heli_lattu_gyro",
+  "textures": {
+    "r": "voidsmp:item/vehicles/fx/rotor",
+    "p": "voidsmp:item/vehicles/fx/prop",
+    "t": "voidsmp:item/vehicles/fx/tread",
+    "w": "voidsmp:item/vehicles/fx/wheel"
+  }
+}

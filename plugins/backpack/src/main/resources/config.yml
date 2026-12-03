@@ -1,0 +1,3 @@
+# Backpack settings. Restart the server after editing.
+# Drop the backpack contents with the rest of the player's items on death (skipped when keep inventory applies).
+drop-on-death: false

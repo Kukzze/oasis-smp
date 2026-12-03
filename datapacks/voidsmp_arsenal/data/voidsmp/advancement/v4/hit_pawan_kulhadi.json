@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "minecraft:entity_type": "minecraft:player",
+              "minecraft:equipment": {
+                "mainhand": {
+                  "items": "minecraft:diamond_axe",
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "voidsmp": "pawan_kulhadi"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "voidsmp:v4/hit/pawan_kulhadi"
+  }
+}

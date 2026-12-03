@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/skycar_sky_taxi",
+  "textures": {
+    "x": "voidsmp:item/vehicles/fx/thruster_cyan",
+    "g": "voidsmp:item/vehicles/fx/glow_cyan"
+  }
+}

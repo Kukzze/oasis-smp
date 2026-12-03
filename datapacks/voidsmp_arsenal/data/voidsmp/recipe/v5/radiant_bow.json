@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/radiant_bow",
+      "minecraft:custom_name": {
+        "text": "Dawn Longbow",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A bow strung with radiant",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows: makes the target glow; bonus damage to undead",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "radiant_bow"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:enchantments": {
+        "minecraft:power": 4,
+        "voidsmp:v5/radiant_shot": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " PA",
+    "QB ",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:glowstone",
+    "Q": "minecraft:gold_ingot",
+    "A": "minecraft:debug_stick",
+    "B": "minecraft:bow"
+  }
+}

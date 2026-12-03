@@ -1,0 +1,22 @@
+name: OasisJobs
+version: 1.0.0
+main: net.voidsmp.jobs.JobsPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+depend: [Vault]
+softdepend: [Essentials]
+description: Jobs that pay money and level up for mining, chopping, digging, farming, hunting, fishing, enchanting and smelting.
+commands:
+  jobs:
+    description: Join, leave and browse jobs.
+    usage: /jobs [join|leave|info <job>] [top <job>] [stats [player]]
+    aliases: [job]
+    permission: oasisjobs.use
+permissions:
+  oasisjobs.use:
+    description: Use jobs.
+    default: true
+  oasisjobs.admin:
+    description: Reload the jobs config.
+    default: op

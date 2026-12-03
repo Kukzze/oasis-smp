@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/stoneheart",
+      "minecraft:custom_name": {
+        "text": "Stoneheart",
+        "color": "gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+0.4 knockback resistance",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+0.5 explosion knockback resistance",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "stoneheart"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:v5_stoneheart_knockback_resistance_0",
+          "amount": 0.4,
+          "operation": "add_value",
+          "slot": "offhand"
+        },
+        {
+          "type": "minecraft:explosion_knockback_resistance",
+          "id": "voidsmp:v5_stoneheart_explosion_knockback_resistance_1",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "OSO",
+    "SRS",
+    "OSO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "S": "minecraft:smooth_stone",
+    "R": "minecraft:debug_stick"
+  }
+}

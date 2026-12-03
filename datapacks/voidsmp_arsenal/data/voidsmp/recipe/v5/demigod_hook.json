@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_hoe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/demigod_hook",
+      "minecraft:custom_name": {
+        "text": "Demigod's Fishhook",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "It once pulled islands from the sea",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: drags the target toward you and slows it",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "demigod_hook"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_demigod_hook_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_demigod_hook_attack_speed",
+          "amount": -2.9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/demigod_hook": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "BBB",
+    "N H",
+    "S  "
+  ],
+  "key": {
+    "B": "minecraft:bone_block",
+    "N": "minecraft:nautilus_shell",
+    "H": "minecraft:netherite_hoe",
+    "S": "minecraft:jigsaw"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_energy_weapons",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/tejas_plasma_mk3",
+      "minecraft:custom_name": {
+        "text": "Tejas Plasma Caster Mk III",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Energy weapon. Right-click to fire (uses Energy Cells)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "12 damage, 60 block range, 0.7s between shots",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Burns, burns",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "tejas_plasma_mk3",
+        "v5c": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 0.7,
+        "cooldown_group": "voidsmp:v5_tejas_plasma_mk3"
+      }
+    }
+  },
+  "pattern": [
+    "BMB",
+    "MEM",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:netherite_ingot",
+    "E": "minecraft:repeating_command_block",
+    "B": "minecraft:blaze_powder"
+  }
+}

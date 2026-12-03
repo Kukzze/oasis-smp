@@ -1,0 +1,5 @@
+name: OasisVoid
+version: 1.0.0
+main: net.voidsmp.oasis.OasisVoidPlugin
+api-version: '26.3'
+load: STARTUP

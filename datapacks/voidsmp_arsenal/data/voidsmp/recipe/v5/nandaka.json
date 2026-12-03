@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/nandaka",
+      "minecraft:custom_name": {
+        "text": "Nandaka",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The sword of Vishnu, the source of joy",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: the target glows",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "25% chance to heal you",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "nandaka"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_nandaka_attack_damage",
+          "amount": 10,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_nandaka_attack_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/nandaka": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " D ",
+    "GBG",
+    " S "
+  ],
+  "key": {
+    "D": "minecraft:diamond_block",
+    "G": "minecraft:gold_block",
+    "B": "minecraft:netherite_sword",
+    "S": "minecraft:test_block"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/skycar_night_cruiser",
+  "textures": {
+    "x": "voidsmp:item/vehicles/fx/thruster_green",
+    "g": "voidsmp:item/vehicles/fx/glow_green"
+  }
+}

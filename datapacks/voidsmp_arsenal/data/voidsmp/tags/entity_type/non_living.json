@@ -1,0 +1,22 @@
+{
+  "values": [
+    "#minecraft:impact_projectiles",
+    "minecraft:item",
+    "minecraft:experience_orb",
+    "minecraft:item_display",
+    "minecraft:block_display",
+    "minecraft:text_display",
+    "minecraft:marker",
+    "minecraft:lightning_bolt",
+    "minecraft:falling_block",
+    "minecraft:item_frame",
+    "minecraft:glow_item_frame",
+    "minecraft:painting",
+    "minecraft:area_effect_cloud",
+    "minecraft:interaction",
+    "minecraft:armor_stand",
+    "minecraft:ender_pearl",
+    "minecraft:fishing_bobber",
+    "#minecraft:boat"
+  ]
+}

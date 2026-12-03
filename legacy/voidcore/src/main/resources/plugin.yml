@@ -1,0 +1,19 @@
+name: VoidCore
+version: 2.0.0
+main: net.voidsmp.core.VoidCorePlugin
+api-version: '26.3'
+load: STARTUP
+description: OneBlock, End boss fight, bonus loot and operator-only command access.
+commands:
+  voidboss:
+    description: Inspect or control the Void Tyrant fight.
+    usage: /voidboss <status|summon|phase 2-4>
+    permission: voidcore.admin
+  oneblock:
+    description: Inspect or adjust OneBlock progress.
+    usage: /oneblock <status|phase 1-9|village|citadel|fastmine m|lucky m|image name cols rows player|skyart name>
+    permission: voidcore.admin
+permissions:
+  voidcore.admin:
+    description: Allows control of VoidCore features.
+    default: op

@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/drone_quad_rider",
+  "textures": {
+    "r": "voidsmp:item/vehicles/fx/rotor"
+  }
+}

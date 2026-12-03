@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_mythic_armour",
+  "result": {
+    "id": "minecraft:netherite_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/valkyrie_leggings",
+      "minecraft:custom_name": {
+        "text": "Valkyrie Leggings",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Valkyrie set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Speed II, Jump Boost II, glide when sneaking in the air",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "valkyrie_leggings",
+        "voidsmp_set": "v5_valkyrie"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "voidsmp:v5_valkyrie",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_valkyrie_leggings_armor",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_valkyrie_leggings_armor_toughness",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:v5_valkyrie_leggings_knockback_resistance",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:safe_fall_distance",
+          "id": "voidsmp:v5_valkyrie_leggings_safe_fall_distance_bonus",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "MTM",
+    " B ",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:phantom_membrane",
+    "T": "minecraft:test_instance_block",
+    "B": "minecraft:netherite_leggings"
+  }
+}

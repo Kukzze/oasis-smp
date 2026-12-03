@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/pixie_ring",
+      "minecraft:custom_name": {
+        "text": "Pixie Ring",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "-0.3 scale",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "pixie_ring"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:scale",
+          "id": "voidsmp:v5_pixie_ring_scale_0",
+          "amount": -0.3,
+          "operation": "add_value",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " P ",
+    "A A",
+    " R "
+  ],
+  "key": {
+    "P": "minecraft:pink_petals",
+    "A": "minecraft:amethyst_shard",
+    "R": "minecraft:debug_stick"
+  }
+}

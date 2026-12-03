@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/ufo_disco",
+  "textures": {
+    "g": "voidsmp:item/vehicles/fx/glow_magenta",
+    "l": "voidsmp:item/vehicles/fx/disco"
+  }
+}

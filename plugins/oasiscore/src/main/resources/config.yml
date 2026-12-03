@@ -1,0 +1,102 @@
+# Scoreboard objective that counts player kills.
+kill-objective: kills
+# Money (Essentials /eco) given whenever someone takes the #1 kill spot.
+top-killer-reward: 1000
+# The same player is paid the top killer reward at most once in this many hours.
+top-killer-reward-cooldown-hours: 24
+# Shown after the top killer's name everywhere.
+top-killer-suffix: " &6♛"
+
+# Economy extras
+daily-reward: 250
+daily-streak-bonus: 50
+# Paid per monster kill. Monsters from spawners, trial spawners, spawn eggs and slime splits pay nothing.
+monster-kill-reward: 5
+# Paid for boss kills, at most once per boss type per player every boss-reward-cooldown-hours.
+boss-rewards:
+  ender_dragon: 2000
+  wither: 1500
+  warden: 1000
+  elder_guardian: 500
+boss-reward-cooldown-hours: 6
+# Paid for these mobs unless they were spawned by a raid or any of the monster exclusions above.
+elite-rewards:
+  ravager: 100
+  evoker: 100
+hourly-playtime-reward: 100
+# Minutes without input after which a player stops earning playtime money.
+playtime-idle-minutes: 5
+minimum-bounty: 100
+# Bounties are not paid when the killer and the victim connect from the same address.
+bounty-same-address-check: true
+
+# Inventory, ender chest, XP and health profiles. Worlds listed under one group share a profile; any world not
+# listed gets its own profile named after the world. Entries are world names or dimension keys.
+profiles:
+  groups:
+    survival: [world, world_nether, world_the_end]
+    oneblock: [oneblock]
+    skyblock: [skyblock]
+    lobby: [lobby]
+    pvp: [pvp]
+  # Group used by worlds not listed above, such as datapack dimensions. Leave empty to give each
+  # unlisted world its own group.
+  default-group: survival
+  # Groups that always start empty and are never saved.
+  transient: [lobby, pvp]
+  # Groups where /daily and bounties work.
+  survival-type: [survival, oneblock, skyblock]
+
+# One random tip is broadcast every 15 minutes while players are online.
+tips:
+  - "&e/daily &7gives money and an item every day in a survival realm. Keep your streak for more!"
+  - "&e/level &7shows your rank. Level up from playtime, kills, mining and advancements."
+  - "&e/shop &7buys and sells items, &e/ah &7is the player auction house."
+  - "&7Claim your base with a &6golden shovel&7. Buy more claim blocks with &e/buyclaimblocks&7."
+  - "&e/bounty <player> <amount> &7puts a price on someone's head."
+  - "&e/titles &7lets you wear a title. Kill more players to unlock better ones."
+  - "&e/tpa <player> &7to teleport to a friend, &e/sethome &7and &e/home &7to save your base."
+  - "&e/tpr &7teleports you to a random place to explore."
+  - "&e/timber &7turns instant tree cutting on or off."
+  - "&7Higher ranks get more homes: &bPlatinum &75, &aEmerald &78, &cGrandmaster &712."
+
+# Order matters: a player without a chosen title automatically wears the first earned (non-free) one.
+# permission: unlocked by a permission. kills: unlocked at that many kills. top: only the #1 killer.
+# Titles with none of these are free for everyone to pick.
+titles:
+  owner:
+    display: "&4&l[OWNER]"
+    permission: oasis.title.owner
+  killer_king:
+    display: "&6&l[⚔ KILLER KING]"
+    top: true
+  legend:
+    display: "&c&l[LEGEND]"
+    kills: 100
+  assassin:
+    display: "&5&l[ASSASSIN]"
+    kills: 50
+  warrior:
+    display: "&9[WARRIOR]"
+    kills: 20
+  fighter:
+    display: "&a[FIGHTER]"
+    kills: 5
+  bhai:
+    display: "&6[Bhai]"
+  desi_gamer:
+    display: "&e[Desi Gamer]"
+  chill_guy:
+    display: "&b[Chill Guy]"
+  noob:
+    display: "&7[Noob]"
+
+# Player teams (/team)
+teams:
+  max-size: 8
+  home-warmup-seconds: 5
+
+# Tab list header. Both lines accept & colour codes and &#rrggbb hex colours; leave one empty to hide it.
+tab-list:
+  title: "&#ffb703&l✦ GAMER'S OASIS SMP ✦"
+  address: "stamina-estates.tun.ply.gg"

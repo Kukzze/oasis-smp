@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/swimmer_anklet",
+      "minecraft:custom_name": {
+        "text": "Swimmer's Anklet",
+        "color": "blue",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+0.6 water movement efficiency",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "swimmer_anklet"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:water_movement_efficiency",
+          "id": "voidsmp:v5_swimmer_anklet_water_movement_efficiency_0",
+          "amount": 0.6,
+          "operation": "add_value",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "K K",
+    "KRK",
+    "P P"
+  ],
+  "key": {
+    "K": "minecraft:kelp",
+    "R": "minecraft:debug_stick",
+    "P": "minecraft:prismarine_shard"
+  }
+}

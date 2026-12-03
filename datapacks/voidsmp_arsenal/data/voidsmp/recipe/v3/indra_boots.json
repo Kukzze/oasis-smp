@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:diamond_boots",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:indra_boots",
+      "minecraft:custom_name": {
+        "text": "Indra Paduka",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Indra set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Speed; Resistance during storms",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "indra_boots",
+        "voidsmp_set": "indra"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "voidsmp:indra",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:indra_boots_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:indra_boots_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " S ",
+    "MPM",
+    " S "
+  ],
+  "key": {
+    "S": "minecraft:debug_stick",
+    "M": "minecraft:lightning_rod",
+    "P": "minecraft:diamond_boots"
+  }
+}

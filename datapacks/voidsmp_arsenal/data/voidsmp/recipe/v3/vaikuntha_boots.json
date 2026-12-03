@@ -1,0 +1,73 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:netherite_boots",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vaikuntha_boots",
+      "minecraft:custom_name": {
+        "text": "Vaikuntha Paduka",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Vaikuntha set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Regeneration, resistance and absorption",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "vaikuntha_boots",
+        "voidsmp_set": "vaikuntha"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "voidsmp:vaikuntha",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:vaikuntha_boots_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:vaikuntha_boots_toughness",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:vaikuntha_boots_kb",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " M ",
+    "CPC",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:jigsaw",
+    "C": "minecraft:structure_block",
+    "P": "minecraft:netherite_boots"
+  }
+}

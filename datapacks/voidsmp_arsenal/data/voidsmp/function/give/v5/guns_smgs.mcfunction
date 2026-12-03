@@ -1,0 +1,12 @@
+function voidsmp:give/bijli_smg_mk1
+function voidsmp:give/bijli_smg_mk2
+function voidsmp:give/bijli_smg_mk3
+function voidsmp:give/machhar_smg_mk1
+function voidsmp:give/machhar_smg_mk2
+function voidsmp:give/machhar_smg_mk3
+function voidsmp:give/cheetah_burst_mk1
+function voidsmp:give/cheetah_burst_mk2
+function voidsmp:give/cheetah_burst_mk3
+function voidsmp:give/drone_smg_mk1
+function voidsmp:give/drone_smg_mk2
+function voidsmp:give/drone_smg_mk3

@@ -1,0 +1,1 @@
+give @s minecraft:piglin_banner_pattern[minecraft:item_model="voidsmp:v5/energy_cell",minecraft:custom_name={"text":"Energy Cell","color":"aqua","italic":false,"bold":true},minecraft:lore=[{"text":"Ammo for energy weapons","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"energy_cell"},minecraft:rarity="uncommon",minecraft:max_stack_size=64] 1

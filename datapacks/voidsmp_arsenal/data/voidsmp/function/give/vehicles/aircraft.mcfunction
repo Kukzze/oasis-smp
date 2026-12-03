@@ -1,0 +1,17 @@
+function voidsmp:give/plane_patang_biplane
+function voidsmp:give/plane_kite_trainer
+function voidsmp:give/plane_garud_prop
+function voidsmp:give/plane_kabootar_cargo
+function voidsmp:give/plane_jal_pari
+function voidsmp:give/plane_khet_uddan
+function voidsmp:give/jet_vayu
+function voidsmp:give/jet_toofan_interceptor
+function voidsmp:give/jet_shyena_stealth
+function voidsmp:give/jet_bijli_fighter
+function voidsmp:give/jet_aakash_ranger
+function voidsmp:give/jet_sonic_raaj
+function voidsmp:give/heli_chakri
+function voidsmp:give/heli_bachav
+function voidsmp:give/heli_garjana
+function voidsmp:give/heli_lattu_gyro
+function voidsmp:give/heli_do_pankha

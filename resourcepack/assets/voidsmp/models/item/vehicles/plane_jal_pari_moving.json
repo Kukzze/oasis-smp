@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/plane_jal_pari",
+  "textures": {
+    "p": "voidsmp:item/vehicles/fx/prop"
+  }
+}

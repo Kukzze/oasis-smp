@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/tide_bow",
+      "minecraft:custom_name": {
+        "text": "Tidal Longbow",
+        "color": "dark_aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A bow strung with tide",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows: extra knockback and a slowing wave",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "tide_bow"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:enchantments": {
+        "minecraft:power": 4,
+        "voidsmp:v5/tide_shot": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " PA",
+    "QB ",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:prismarine_shard",
+    "Q": "minecraft:nautilus_shell",
+    "A": "minecraft:debug_stick",
+    "B": "minecraft:bow"
+  }
+}

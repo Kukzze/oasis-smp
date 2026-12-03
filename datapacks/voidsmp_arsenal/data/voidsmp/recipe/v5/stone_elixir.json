@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "voidsmp_v5_elixirs_and_medicine",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/stone_elixir",
+      "minecraft:custom_name": {
+        "text": "Stoneskin Elixir",
+        "color": "gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elixir. Drink it",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Resistance II (120s)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "stone_elixir"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 8,
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:resistance",
+                "amplifier": 1,
+                "duration": 2400
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:use_cooldown": {
+        "seconds": 10,
+        "cooldown_group": "voidsmp:v5_elixirs"
+      }
+    }
+  },
+  "ingredients": [
+    "minecraft:iron_block",
+    "minecraft:obsidian",
+    "minecraft:glass_bottle",
+    "minecraft:nether_wart"
+  ]
+}

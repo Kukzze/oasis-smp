@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "voidsmp:item/v5/toofan_ar_mk3"
+  }
+}

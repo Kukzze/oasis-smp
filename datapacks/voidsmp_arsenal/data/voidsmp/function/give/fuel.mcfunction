@@ -1,0 +1,1 @@
+give @s minecraft:guster_banner_pattern[minecraft:item_model="voidsmp:fuel",minecraft:custom_name={"text":"Fuel Canister","color":"gold","italic":false,"bold":true},minecraft:lore=[{"text":"Fuel for the Flamethrower and Jetpack","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"fuel"},minecraft:rarity="uncommon",minecraft:max_stack_size=64] 1

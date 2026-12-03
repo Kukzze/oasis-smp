@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/tank_gadaa",
+  "textures": {
+    "k": "voidsmp:item/vehicles/fx/track",
+    "w": "voidsmp:item/vehicles/fx/wheel"
+  }
+}

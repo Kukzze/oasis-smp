@@ -1,0 +1,75 @@
+# Name of the void world that holds the courses. It is created on first start.
+world: parkour
+
+# Blocks between neighbouring player lanes along the Z axis. Values below 64 are raised to 64 so lanes never overlap.
+lane-spacing: 300
+
+# Where players are sent when the place they joined from can no longer be used, for example because its world was removed.
+# Leave the world empty to use the spawn point of the world they came from.
+fallback-location:
+  world: ''
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+# Commands players may still use during a run, without the slash. /parkour itself is always allowed.
+# Players with parkour.bypass may use every command.
+allowed-commands:
+  - msg
+  - tell
+  - r
+
+# Items paid out the first time a player reaches a checkpoint. A checkpoint comes every 25 jumps, so every threshold
+# must be a multiple of 25. When several thresholds match a checkpoint, the highest one is paid.
+rewards:
+  25:
+    item: DIAMOND
+    amount: 1
+  100:
+    item: NETHERITE_INGOT
+    amount: 1
+
+# Player-facing text in MiniMessage format. Words in angle brackets such as <jumps> are filled in by the plugin.
+# Text without its own colour uses the colour shown in the comment. Set a message to '' to stop sending it.
+messages:
+  # Red.
+  only-players: Only players can do that.
+  # Red.
+  not-in-run: You are not in parkour.
+  # Red.
+  already-running: You are already running. Use /parkour leave to exit.
+  # Red.
+  command-blocked: You cannot use that command during parkour. Use /parkour leave first.
+  # Gold.
+  top-header: Parkour leaderboard
+  # Yellow.
+  top-entry: '<rank>. <name> - <jumps> jumps'
+  # Gold, shown above the sidebar leaderboard.
+  sidebar-title: Parkour Best
+  # Gold title and grey subtitle shown when a run starts.
+  join-title: Infinite Parkour
+  join-subtitle: Follow the sparkles. /parkour leave to exit
+  # Gold title, and a subtitle in the colour of the next theme.
+  checkpoint-title: 'Checkpoint <index>'
+  checkpoint-subtitle: 'Next theme: <theme>'
+  # Boss bar, in the colour of the current theme.
+  bar: 'Jump <jumps>  |  Best <best>  |  <theme>'
+  # Aqua.
+  reward: 'Checkpoint reward: <amount> <item>'
+  # Yellow. Sent when the inventory and ender chest are both full.
+  reward-stored: Your inventory and ender chest are full. The reward will be dropped at your feet when you leave parkour.
+  # Yellow.
+  reward-dropped: Your parkour rewards did not fit in your inventory and were dropped at your feet.
+  # Aqua.
+  reward-delivered: Your stored parkour rewards were added to your inventory.
+  # Theme names, used by <theme>.
+  themes:
+    meadow: Meadow
+    desert: Desert
+    frost: Frost
+    ocean: Ocean
+    nether: Nether
+    end: The End
+    rainbow: Rainbow

@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/radiant_chestplate",
+      "minecraft:custom_name": {
+        "text": "Dawn Chestplate",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Dawn set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Absorption every 30 seconds",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "radiant_chestplate",
+        "voidsmp_set": "v5_radiant"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "voidsmp:v5_radiant",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_radiant_chestplate_armor",
+          "amount": 8,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_radiant_chestplate_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:max_health",
+          "id": "voidsmp:v5_radiant_chestplate_max_health_bonus",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:glowstone",
+    "Q": "minecraft:gold_ingot",
+    "B": "minecraft:diamond_chestplate"
+  }
+}

@@ -1,0 +1,12 @@
+function voidsmp:give/desi_katta
+function voidsmp:give/ak47
+function voidsmp:give/shotgun
+function voidsmp:give/sniper
+function voidsmp:give/rocket_launcher
+function voidsmp:give/minigun
+function voidsmp:give/flamethrower
+function voidsmp:give/taser
+function voidsmp:give/bullet
+function voidsmp:give/shell
+function voidsmp:give/rocket
+function voidsmp:give/fuel

@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "voidsmp_v5_food_and_drink",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/seekh_kebab",
+      "minecraft:custom_name": {
+        "text": "Seekh Kebab",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Smoky and juicy",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Speed (30s)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "seekh_kebab"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:max_stack_size": 16,
+      "minecraft:food": {
+        "nutrition": 8,
+        "saturation": 10,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": true,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:speed",
+                "amplifier": 0,
+                "duration": 600
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ingredients": [
+    "minecraft:cooked_beef",
+    "minecraft:stick",
+    "minecraft:wheat_seeds"
+  ]
+}

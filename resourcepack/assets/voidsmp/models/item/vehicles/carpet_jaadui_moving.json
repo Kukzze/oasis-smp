@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/carpet_jaadui",
+  "textures": {
+    "m": "voidsmp:item/vehicles/fx/magic"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/thunderers_maul",
+      "minecraft:custom_name": {
+        "text": "Thunderer's Maul",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The storm god's hammer, heavy as a mountain",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: 40% chance to call down a chain of lightning",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Slows the target",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "thunderers_maul"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_thunderers_maul_attack_damage",
+          "amount": 14,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_thunderers_maul_attack_speed",
+          "amount": -3.25,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_knockback",
+          "id": "voidsmp:v5_thunderers_maul_attack_knockback",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/thunderers_maul": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "XSX",
+    "LBL",
+    " R "
+  ],
+  "key": {
+    "X": "minecraft:iron_block",
+    "S": "minecraft:test_block",
+    "L": "minecraft:lightning_rod",
+    "B": "minecraft:netherite_axe",
+    "R": "minecraft:breeze_rod"
+  }
+}

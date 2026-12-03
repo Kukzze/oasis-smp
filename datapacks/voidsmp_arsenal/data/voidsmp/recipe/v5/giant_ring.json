@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/giant_ring",
+      "minecraft:custom_name": {
+        "text": "Ring of the Giant",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+0.2 scale",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+0.5 entity interaction range",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "+0.5 block interaction range",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "giant_ring"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:scale",
+          "id": "voidsmp:v5_giant_ring_scale_0",
+          "amount": 0.2,
+          "operation": "add_value",
+          "slot": "offhand"
+        },
+        {
+          "type": "minecraft:entity_interaction_range",
+          "id": "voidsmp:v5_giant_ring_entity_interaction_range_1",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "offhand"
+        },
+        {
+          "type": "minecraft:block_interaction_range",
+          "id": "voidsmp:v5_giant_ring_block_interaction_range_2",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " B ",
+    "I I",
+    " R "
+  ],
+  "key": {
+    "B": "minecraft:iron_block",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:jigsaw"
+  }
+}

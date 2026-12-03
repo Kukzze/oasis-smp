@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:ominous_trial_key",
+    "count": 6,
+    "components": {
+      "minecraft:item_model": "voidsmp:shell",
+      "minecraft:custom_name": {
+        "text": "Shotgun Shells",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Ammo for the Shotgun",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "shell"
+      },
+      "minecraft:rarity": "uncommon",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  "ingredients": [
+    "minecraft:iron_nugget",
+    "minecraft:gunpowder",
+    "minecraft:gunpowder",
+    "minecraft:paper"
+  ]
+}

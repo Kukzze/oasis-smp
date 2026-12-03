@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/kart_turbo",
+  "textures": {
+    "t": "voidsmp:item/vehicles/fx/tread",
+    "w": "voidsmp:item/vehicles/fx/wheel"
+  }
+}

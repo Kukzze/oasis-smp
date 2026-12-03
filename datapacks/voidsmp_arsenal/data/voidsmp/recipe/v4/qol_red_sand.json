@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:red_sand",
+    "count": 4
+  },
+  "ingredients": [
+    "minecraft:red_sandstone"
+  ]
+}

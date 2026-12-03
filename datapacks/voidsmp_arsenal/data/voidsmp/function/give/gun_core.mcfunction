@@ -1,0 +1,1 @@
+give @s minecraft:chain_command_block[minecraft:item_model="voidsmp:v5/gun_core",minecraft:custom_name={"text":"Gun Core","color":"gray","italic":false,"bold":true},minecraft:lore=[{"text":"The firing mechanism for every v5 gun","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"gun_core"},minecraft:rarity="rare",minecraft:max_stack_size=64] 1

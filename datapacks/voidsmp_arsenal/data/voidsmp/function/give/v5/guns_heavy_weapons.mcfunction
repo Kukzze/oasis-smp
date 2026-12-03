@@ -1,0 +1,12 @@
+function voidsmp:give/bhaari_lmg_mk1
+function voidsmp:give/bhaari_lmg_mk2
+function voidsmp:give/bhaari_lmg_mk3
+function voidsmp:give/gola_launcher_mk1
+function voidsmp:give/gola_launcher_mk2
+function voidsmp:give/gola_launcher_mk3
+function voidsmp:give/agnivarsha_mk1
+function voidsmp:give/agnivarsha_mk2
+function voidsmp:give/agnivarsha_mk3
+function voidsmp:give/hathoda_rocket_mk1
+function voidsmp:give/hathoda_rocket_mk2
+function voidsmp:give/hathoda_rocket_mk3

@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/jeep_ghati_climber",
+  "textures": {
+    "w": "voidsmp:item/vehicles/fx/wheel",
+    "t": "voidsmp:item/vehicles/fx/tread"
+  }
+}

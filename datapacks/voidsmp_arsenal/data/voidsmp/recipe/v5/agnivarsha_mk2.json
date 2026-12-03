@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_heavy_weapons",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/agnivarsha_mk2",
+      "minecraft:custom_name": {
+        "text": "Agnivarsha Projector Mk II",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Heavy. Right-click to fire (uses Fuel Canisters)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "3 damage x 5 pellets, 11 block range, 0.15s between shots",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Hold to fire, burns, burns",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "agnivarsha_mk2",
+        "v5c": true
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 0.15,
+        "cooldown_group": "voidsmp:v5_agnivarsha_mk2"
+      }
+    }
+  },
+  "pattern": [
+    "MMF",
+    "BCM",
+    "L  "
+  ],
+  "key": {
+    "M": "minecraft:diamond",
+    "C": "minecraft:chain_command_block",
+    "F": "minecraft:fire_charge",
+    "B": "minecraft:blaze_rod",
+    "L": "minecraft:lava_bucket"
+  }
+}

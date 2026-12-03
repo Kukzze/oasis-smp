@@ -1,0 +1,9 @@
+{
+  "parent": "voidsmp:item/vehicles/vimana_surya_rath",
+  "textures": {
+    "t": "voidsmp:item/vehicles/fx/tread",
+    "w": "voidsmp:item/vehicles/fx/wheel",
+    "g": "voidsmp:item/vehicles/fx/glow_gold",
+    "f": "voidsmp:item/vehicles/fx/flame"
+  }
+}

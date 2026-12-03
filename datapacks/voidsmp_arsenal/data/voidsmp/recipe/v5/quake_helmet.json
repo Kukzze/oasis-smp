@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/quake_helmet",
+      "minecraft:custom_name": {
+        "text": "Quake Helmet",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Quake set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Haste",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "quake_helmet",
+        "voidsmp_set": "v5_quake"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "head",
+        "asset_id": "voidsmp:v5_quake",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_quake_helmet_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_quake_helmet_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:v5_quake_helmet_knockback_resistance_bonus",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:obsidian",
+    "Q": "minecraft:iron_block",
+    "B": "minecraft:diamond_helmet"
+  }
+}

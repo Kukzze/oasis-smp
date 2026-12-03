@@ -1,0 +1,8 @@
+{
+  "parent": "voidsmp:item/vehicles/jet_bijli_fighter",
+  "textures": {
+    "x": "voidsmp:item/vehicles/fx/thruster_orange",
+    "t": "voidsmp:item/vehicles/fx/tread",
+    "w": "voidsmp:item/vehicles/fx/wheel"
+  }
+}

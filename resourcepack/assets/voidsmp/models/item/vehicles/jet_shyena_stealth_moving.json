@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/jet_shyena_stealth",
+  "textures": {
+    "x": "voidsmp:item/vehicles/fx/thruster_orange"
+  }
+}

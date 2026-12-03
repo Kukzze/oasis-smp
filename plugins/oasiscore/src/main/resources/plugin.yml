@@ -1,0 +1,81 @@
+name: OasisCore
+version: 1.2.0
+main: net.voidsmp.oasis.OasisCorePlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+softdepend: [Vault, Essentials, LuckPerms, GriefPrevention]
+description: Lobby hub, per-realm inventories, PvP arena kits, economy rewards, levels, titles, teams and warps.
+commands:
+  oasis:
+    description: Admin command for Oasis SMP management.
+    permission: oasis.admin
+  titles:
+    description: Pick a title to show next to your name.
+    aliases: [tag, tags]
+    permission: oasis.titles
+  daily:
+    description: Collect your daily reward.
+    aliases: [reward]
+  bounty:
+    description: Put a bounty on a player, or list bounties.
+    aliases: [bounties]
+  level:
+    description: Show your level and rank, or another player's.
+    aliases: [lvl, rank]
+  leveltop:
+    description: Top 10 levels.
+    aliases: [lvltop, ranktop]
+  hub:
+    description: Teleport to the central server lobby.
+    aliases: [lobby]
+  survival:
+    description: Teleport to the main Survival SMP.
+    aliases: [smp]
+  oneblock:
+    description: Teleport to the OneBlock world.
+  skyblock:
+    description: Teleport to the Skyblock world.
+  pvp:
+    description: Teleport to the PvP Arena.
+  menu:
+    description: Open the Server Navigator menu.
+    aliases: [navigator, server]
+  warps:
+    description: Browse and teleport to player warps.
+    aliases: [warp, pwarp, pwarps]
+  setwarp:
+    description: Create a public player warp at your location.
+    aliases: [createwarp, pwarpset]
+  delwarp:
+    description: Delete one of your player warps.
+    aliases: [deletewarp, removewarp, pwarpdel]
+  troll:
+    description: Open the owner-only troll menu.
+    usage: /troll [player] [troll]
+    permission: oasis.troll
+  team:
+    description: Create and manage player teams. Operators use /minecraft:team for vanilla scoreboard teams.
+    aliases: [clan]
+  tc:
+    description: Send a message to your team.
+    aliases: [teamchat]
+permissions:
+  oasis.troll:
+    description: Use the troll menu.
+    default: op
+  oasis.titles:
+    description: Use /titles.
+    default: true
+  oasis.title.owner:
+    description: Unlocks the OWNER title.
+    default: false
+  oasis.admin:
+    description: Use /oasis and manage any player warp.
+    default: op
+  oasis.build:
+    description: Build in the lobby and the PvP arena.
+    default: op
+  oasis.warps.vip:
+    description: Create up to 6 player warps instead of 3.
+    default: false

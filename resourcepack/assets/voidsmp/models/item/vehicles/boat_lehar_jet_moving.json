@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/boat_lehar_jet",
+  "textures": {
+    "x": "voidsmp:item/vehicles/fx/thruster_cyan"
+  }
+}

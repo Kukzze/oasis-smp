@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/vimana_mayura",
+  "textures": {
+    "g": "voidsmp:item/vehicles/fx/glow_gold"
+  }
+}

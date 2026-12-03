@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_vehicles_cars",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vehicles/car_mela_wagon",
+      "minecraft:custom_name": {
+        "text": "Mela Wagon",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Loaded to the roof for the village fair",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Ground vehicle, 4 seats",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Top speed 52 km/h, health 60",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Right-click a block to place it",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "W/S to drive, steer with the mouse, Shift to get out",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak + right-click it to pick it up",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "car_mela_wagon",
+        "PublicBukkitValues": {
+          "voidsmp:vehicle": "car_mela_wagon"
+        }
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {}
+    }
+  },
+  "pattern": [
+    " G ",
+    "CEC",
+    "T T"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "E": "minecraft:command_block_minecart",
+    "T": "minecraft:black_concrete",
+    "C": "minecraft:green_concrete"
+  }
+}

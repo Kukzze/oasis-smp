@@ -1,0 +1,5 @@
+# PlayerFinder settings. Restart the server after editing.
+# Show each player's block coordinates in the tab list.
+tab-coordinates: false
+# World names where coordinates are never shown (tab list and /where); players there are listed by world name only.
+hidden-worlds: []

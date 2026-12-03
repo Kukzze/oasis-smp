@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_guns_heavy_weapons",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/hathoda_rocket_mk3",
+      "minecraft:custom_name": {
+        "text": "Hathoda Rocket Launcher Mk III",
+        "color": "light_purple",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Heavy. Right-click to fire (uses Rockets)",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "24 blast damage in a 4.5-block radius, 108 block range, 3s between shots",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Heavy (slows you)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "hathoda_rocket_mk3",
+        "v5c": true,
+        "v5heavy": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 3,
+        "cooldown_group": "voidsmp:v5_hathoda_rocket_mk3"
+      }
+    }
+  },
+  "pattern": [
+    "MMM",
+    "TCF",
+    "MMM"
+  ],
+  "key": {
+    "M": "minecraft:netherite_ingot",
+    "C": "minecraft:chain_command_block",
+    "T": "minecraft:tnt",
+    "F": "minecraft:fire_charge"
+  }
+}

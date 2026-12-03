@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:name_tag",
+    "count": 1
+  },
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:string",
+    "minecraft:iron_ingot"
+  ]
+}

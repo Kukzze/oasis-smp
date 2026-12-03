@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "result": {
+    "id": "minecraft:diamond_horse_armor",
+    "count": 1
+  },
+  "pattern": [
+    "  M",
+    "MWM",
+    "M M"
+  ],
+  "key": {
+    "M": "minecraft:diamond",
+    "W": "#minecraft:wool"
+  }
+}

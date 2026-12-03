@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:mahisha_aahvan",
+      "minecraft:custom_name": {
+        "text": "Mahisha Aahvan",
+        "color": "dark_red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A horn that calls the buffalo demon",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Use: summon Mahishasura (boss)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "mahisha_aahvan"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:max_stack_size": 16,
+      "minecraft:consumable": {
+        "consume_seconds": 1.2,
+        "animation": "toot_horn",
+        "sound": "minecraft:entity.ravager.roar",
+        "has_consume_particles": false
+      }
+    }
+  },
+  "pattern": [
+    "SLS",
+    "LNL",
+    "SGS"
+  ],
+  "key": {
+    "S": "minecraft:debug_stick",
+    "L": "minecraft:leather",
+    "N": "minecraft:netherite_ingot",
+    "G": "minecraft:gold_block"
+  }
+}

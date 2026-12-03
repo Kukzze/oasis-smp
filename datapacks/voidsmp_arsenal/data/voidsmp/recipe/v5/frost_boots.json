@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_armour",
+  "result": {
+    "id": "minecraft:diamond_boots",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/frost_boots",
+      "minecraft:custom_name": {
+        "text": "Rime Boots",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Rime set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Resistance",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "frost_boots",
+        "voidsmp_set": "v5_frost"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "voidsmp:v5_frost",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_frost_boots_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_frost_boots_armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:movement_efficiency",
+          "id": "voidsmp:v5_frost_boots_movement_efficiency_bonus",
+          "amount": 0.25,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " A ",
+    "PBP",
+    " Q "
+  ],
+  "key": {
+    "A": "minecraft:debug_stick",
+    "P": "minecraft:blue_ice",
+    "Q": "minecraft:snow_block",
+    "B": "minecraft:diamond_boots"
+  }
+}

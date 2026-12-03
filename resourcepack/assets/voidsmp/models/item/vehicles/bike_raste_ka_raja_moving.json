@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/bike_raste_ka_raja",
+  "textures": {
+    "t": "voidsmp:item/vehicles/fx/tread",
+    "w": "voidsmp:item/vehicles/fx/wheel"
+  }
+}

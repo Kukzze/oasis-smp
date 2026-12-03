@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/sea_cutter",
+      "minecraft:custom_name": {
+        "text": "Sea-Storm Cutter",
+        "color": "dark_aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Pulled from the tail of the eight-headed serpent",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: a wave hurls and slows enemies nearby",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "sea_cutter"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_sea_cutter_attack_damage",
+          "amount": 12,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_sea_cutter_attack_speed",
+          "amount": -3.1,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/sea_cutter": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "HPH",
+    "PBP",
+    " S "
+  ],
+  "key": {
+    "H": "minecraft:heart_of_the_sea",
+    "P": "minecraft:prismarine_bricks",
+    "B": "minecraft:netherite_sword",
+    "S": "minecraft:test_block"
+  }
+}

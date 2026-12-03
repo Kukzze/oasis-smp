@@ -1,0 +1,16 @@
+name: Backpack
+version: 1.0.0
+main: net.voidsmp.backpack.BackpackPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+description: A personal 54-slot backpack for every player, opened with /bp.
+commands:
+  backpack:
+    description: Open your backpack.
+    aliases: [bp]
+    permission: backpack.use
+permissions:
+  backpack.use:
+    description: Allows opening your own backpack.
+    default: true

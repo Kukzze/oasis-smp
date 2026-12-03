@@ -1,0 +1,1 @@
+give @s minecraft:command_block_minecart[minecraft:item_model="voidsmp:vehicles/vehicle_engine",minecraft:custom_name={"text":"Vehicle Engine","color":"gold","italic":false,"bold":true},minecraft:lore=[{"text":"A crafting part for vehicles","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"vehicle_engine"},minecraft:rarity="rare"] 1

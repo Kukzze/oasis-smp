@@ -1,0 +1,47 @@
+# Most vehicles one player may have placed at the same time.
+max-per-player: 3
+# Most vehicles placed on the whole server.
+max-total: 200
+# Worlds where vehicles cannot be placed.
+disabled-worlds: []
+# Extra yaw (degrees) applied to every model. Use 180 if the models face backwards.
+model-yaw-offset: 0
+# Multiplies every vehicle's top speed.
+speed-multiplier: 1.0
+# Engine sounds and exhaust particles while driving.
+sounds: true
+particles: true
+# Worlds where vehicle weapons cannot be fired. Weapons are also off in any world whose pvp game rule is false.
+weapons-disabled-worlds: []
+# Vehicle weapons. Drivers fire with left-click. "vehicles" lists type ids; an entry ending in * matches a prefix.
+# Explosions hurt players, mobs and vehicles but never break blocks or start fires. Dropped items, item frames,
+# paintings, armor stands and end crystals are never damaged. The riders of the firing vehicle are never hurt.
+#   name            shown in the action bar
+#   speed           blocks per tick at launch
+#   gravity         true for a falling shell, false for a straight missile
+#   power           explosion power (TNT is 4)
+#   cooldown-ticks  reload time per vehicle (20 ticks = 1 second)
+#   vehicle-damage  damage dealt to vehicles at the centre of the blast
+#   sound           sound played on firing
+#   smoke-trail     smoke behind the projectile
+weapons:
+  cannon:
+    name: Cannon
+    vehicles: ["tank_*"]
+    speed: 2.4
+    gravity: true
+    power: 2.5
+    cooldown-ticks: 50
+    vehicle-damage: 40
+    sound: minecraft:entity.generic.explode
+    smoke-trail: true
+  missiles:
+    name: Missiles
+    vehicles: [jet_toofan_interceptor, jet_bijli_fighter, jet_shyena_stealth, heli_garjana]
+    speed: 3.5
+    gravity: false
+    power: 2.0
+    cooldown-ticks: 25
+    vehicle-damage: 25
+    sound: minecraft:entity.firework_rocket.launch
+    smoke-trail: true

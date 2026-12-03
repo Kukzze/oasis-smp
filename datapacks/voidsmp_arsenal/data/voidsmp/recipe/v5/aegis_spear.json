@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_spear",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/aegis_spear",
+      "minecraft:custom_name": {
+        "text": "Aegis Spear",
+        "color": "gray",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The spear of the goddess of wisdom",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: you gain Resistance",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "30% chance to gain Absorption",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "aegis_spear"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_aegis_spear_attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_aegis_spear_attack_speed",
+          "amount": -2.8,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/aegis_spear": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " IS",
+    " BI",
+    "O  "
+  ],
+  "key": {
+    "I": "minecraft:iron_block",
+    "S": "minecraft:shield",
+    "B": "minecraft:netherite_spear",
+    "O": "minecraft:structure_block"
+  }
+}

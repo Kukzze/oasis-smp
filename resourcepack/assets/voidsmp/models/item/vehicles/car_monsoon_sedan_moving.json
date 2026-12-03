@@ -1,0 +1,7 @@
+{
+  "parent": "voidsmp:item/vehicles/car_monsoon_sedan",
+  "textures": {
+    "t": "voidsmp:item/vehicles/fx/tread",
+    "w": "voidsmp:item/vehicles/fx/wheel"
+  }
+}

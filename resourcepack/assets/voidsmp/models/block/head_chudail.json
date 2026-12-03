@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "voidsmp:block/head_chudail_face",
+    "face": "voidsmp:block/head_chudail_face",
+    "side": "voidsmp:block/head_chudail_side",
+    "back": "voidsmp:block/head_chudail_back",
+    "top": "voidsmp:block/head_chudail_top",
+    "bottom": "voidsmp:block/head_chudail_bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "north": {
+          "texture": "#face"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        }
+      }
+    }
+  ]
+}

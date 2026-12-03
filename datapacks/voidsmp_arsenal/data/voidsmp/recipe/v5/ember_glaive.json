@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_elemental_weapons",
+  "result": {
+    "id": "minecraft:diamond_axe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/ember_glaive",
+      "minecraft:custom_name": {
+        "text": "Cinder Glaive",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "An elemental glaive of ember",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: Sets the target on fire",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "ember_glaive"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_ember_glaive_attack_damage",
+          "amount": 8.5,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_ember_glaive_attack_speed",
+          "amount": -3,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:entity_interaction_range",
+          "id": "voidsmp:v5_ember_glaive_entity_interaction_range",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/ember": 2
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " PP",
+    "QBP",
+    "A  "
+  ],
+  "key": {
+    "P": "minecraft:blaze_rod",
+    "Q": "minecraft:magma_cream",
+    "B": "minecraft:diamond_axe",
+    "A": "minecraft:debug_stick"
+  }
+}

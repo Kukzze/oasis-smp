@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "online": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "voidsmp:v4/ravan_khanda",
+      "voidsmp:v4/bhim_gada",
+      "voidsmp:v4/chandra_katar",
+      "voidsmp:v4/pawan_kulhadi",
+      "voidsmp:v4/durga_khadga",
+      "voidsmp:v4/tandav_chhuri",
+      "voidsmp:v4/shiv_netra",
+      "voidsmp:v4/agni_dand",
+      "voidsmp:v4/qol_saddle",
+      "voidsmp:v4/qol_name_tag",
+      "voidsmp:v4/qol_string",
+      "voidsmp:v4/qol_flint",
+      "voidsmp:v4/qol_sand",
+      "voidsmp:v4/qol_red_sand",
+      "voidsmp:v4/qol_quartz",
+      "voidsmp:v4/qol_glowstone_dust",
+      "voidsmp:v4/qol_cobweb",
+      "voidsmp:v4/qol_chests",
+      "voidsmp:v4/qol_sticks",
+      "voidsmp:v4/qol_enchanted_golden_apple",
+      "voidsmp:v4/qol_trident",
+      "voidsmp:v4/qol_experience_bottle",
+      "voidsmp:v4/qol_iron_horse_armor",
+      "voidsmp:v4/qol_golden_horse_armor",
+      "voidsmp:v4/qol_diamond_horse_armor",
+      "voidsmp:v4/qol_leather_from_flesh",
+      "voidsmp:v4/qol_leather_from_flesh_smoker"
+    ]
+  }
+}

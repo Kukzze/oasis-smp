@@ -1,0 +1,15 @@
+function voidsmp:give/chhotu_p1_mk1
+function voidsmp:give/chhotu_p1_mk2
+function voidsmp:give/chhotu_p1_mk3
+function voidsmp:give/baaz_hand_cannon_mk1
+function voidsmp:give/baaz_hand_cannon_mk2
+function voidsmp:give/baaz_hand_cannon_mk3
+function voidsmp:give/patakha_mp_mk1
+function voidsmp:give/patakha_mp_mk2
+function voidsmp:give/patakha_mp_mk3
+function voidsmp:give/sher_revolver_mk1
+function voidsmp:give/sher_revolver_mk2
+function voidsmp:give/sher_revolver_mk3
+function voidsmp:give/jugnu_flare_mk1
+function voidsmp:give/jugnu_flare_mk2
+function voidsmp:give/jugnu_flare_mk3

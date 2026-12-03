@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_vehicles_boats",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vehicles/boat_machli",
+      "minecraft:custom_name": {
+        "text": "Machli Speedboat",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Darts across the water like a fish",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Boat, 2 seats",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Top speed 67 km/h, health 50",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Right-click a block to place it",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "W/S to drive on water, steer with the mouse, Shift to get out",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak + right-click it to pick it up",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "boat_machli",
+        "PublicBukkitValues": {
+          "voidsmp:vehicle": "boat_machli"
+        }
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {}
+    }
+  },
+  "pattern": [
+    "C C",
+    "CEC",
+    "XXX"
+  ],
+  "key": {
+    "E": "minecraft:command_block_minecart",
+    "C": "minecraft:light_blue_wool",
+    "X": "minecraft:birch_boat"
+  }
+}

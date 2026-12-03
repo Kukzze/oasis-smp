@@ -1,0 +1,212 @@
+# OasisJobs settings. Pay values are in dollars at level 1. Use /jobs reload after editing.
+max-jobs: 3
+level-cap: 50
+# Extra pay per level above 1 (0.02 = +2% per level, so level 50 pays 1.98x).
+pay-bonus-per-level: 0.02
+# Job XP gained per dollar earned (before the level bonus).
+xp-per-dollar: 10
+# XP needed to go from level L to L+1 = xp-base * L ^ xp-exponent
+xp-base: 100
+xp-exponent: 1.6
+# Worlds (dimension keys) where jobs pay nothing.
+disabled-worlds: []
+# Fishing pays nothing while the player has been idle (no input) for longer than this many seconds.
+fishing-max-idle-seconds: 300
+# Mobs that spawned for these reasons pay nothing when killed (spawn reason names from the server API).
+blocked-spawn-reasons:
+  - SPAWNER
+  - TRIAL_SPAWNER
+  - SPAWNER_EGG
+  - RAID
+  - SPELL
+  - REINFORCEMENTS
+  - BUILD_WITHER
+  - ENDER_PEARL
+  - SLIME_SPLIT
+  - COMMAND
+  - CUSTOM
+
+jobs:
+  miner:
+    name: Miner
+    icon: IRON_PICKAXE
+    color: GRAY
+    description: Mine stone and ores. Placed and generated blocks pay nothing.
+    break:
+      STONE: 0.05
+      DEEPSLATE: 0.07
+      TUFF: 0.05
+      CALCITE: 0.05
+      NETHERRACK: 0.02
+      BLACKSTONE: 0.05
+      BASALT: 0.04
+      END_STONE: 0.08
+      COAL_ORE: 1.5
+      DEEPSLATE_COAL_ORE: 1.8
+      COPPER_ORE: 1.0
+      DEEPSLATE_COPPER_ORE: 1.2
+      IRON_ORE: 2.5
+      DEEPSLATE_IRON_ORE: 3.0
+      GOLD_ORE: 3.5
+      DEEPSLATE_GOLD_ORE: 4.0
+      NETHER_GOLD_ORE: 1.0
+      REDSTONE_ORE: 1.5
+      DEEPSLATE_REDSTONE_ORE: 1.8
+      LAPIS_ORE: 2.5
+      DEEPSLATE_LAPIS_ORE: 3.0
+      DIAMOND_ORE: 12
+      DEEPSLATE_DIAMOND_ORE: 14
+      EMERALD_ORE: 15
+      DEEPSLATE_EMERALD_ORE: 18
+      NETHER_QUARTZ_ORE: 1.0
+      ANCIENT_DEBRIS: 30
+      AMETHYST_CLUSTER: 1.0
+  lumberjack:
+    name: Lumberjack
+    icon: IRON_AXE
+    color: GOLD
+    description: Chop down trees. Placed logs pay nothing.
+    break:
+      OAK_LOG: 0.4
+      SPRUCE_LOG: 0.4
+      BIRCH_LOG: 0.4
+      JUNGLE_LOG: 0.4
+      ACACIA_LOG: 0.4
+      DARK_OAK_LOG: 0.4
+      MANGROVE_LOG: 0.45
+      CHERRY_LOG: 0.45
+      PALE_OAK_LOG: 0.5
+      CRIMSON_STEM: 0.5
+      WARPED_STEM: 0.5
+  digger:
+    name: Digger
+    icon: IRON_SHOVEL
+    color: YELLOW
+    description: Dig dirt, sand, gravel and clay. Placed or fallen blocks pay nothing.
+    break:
+      DIRT: 0.05
+      GRASS_BLOCK: 0.06
+      COARSE_DIRT: 0.06
+      ROOTED_DIRT: 0.08
+      PODZOL: 0.1
+      MYCELIUM: 0.15
+      MUD: 0.08
+      SAND: 0.06
+      RED_SAND: 0.07
+      GRAVEL: 0.08
+      CLAY: 0.3
+      SOUL_SAND: 0.1
+      SOUL_SOIL: 0.1
+      SNOW_BLOCK: 0.05
+  farmer:
+    name: Farmer
+    icon: IRON_HOE
+    color: GREEN
+    description: Harvest fully grown crops and breed animals.
+    break:
+      WHEAT: 0.25
+      CARROTS: 0.25
+      POTATOES: 0.25
+      BEETROOTS: 0.25
+      NETHER_WART: 0.3
+      COCOA: 0.3
+      MELON: 0.3
+      PUMPKIN: 0.35
+      SUGAR_CANE: 0.1
+      CACTUS: 0.1
+      BAMBOO: 0.03
+    breed:
+      COW: 1.0
+      SHEEP: 1.0
+      PIG: 1.0
+      CHICKEN: 0.5
+      RABBIT: 1.0
+      GOAT: 1.5
+      HORSE: 2.0
+      LLAMA: 1.5
+      BEE: 2.0
+      TURTLE: 3.0
+      ARMADILLO: 2.0
+  hunter:
+    name: Hunter
+    icon: IRON_SWORD
+    color: RED
+    description: Slay hostile mobs. Spawner mobs pay nothing.
+    kill:
+      ZOMBIE: 1.0
+      ZOMBIE_VILLAGER: 1.2
+      HUSK: 1.2
+      DROWNED: 1.2
+      SKELETON: 1.2
+      STRAY: 1.2
+      BOGGED: 1.5
+      CREEPER: 1.5
+      SPIDER: 1.0
+      CAVE_SPIDER: 1.0
+      ENDERMAN: 2.5
+      WITCH: 3.0
+      SLIME: 0.3
+      MAGMA_CUBE: 0.5
+      PHANTOM: 2.0
+      SILVERFISH: 0.2
+      ENDERMITE: 0.2
+      GUARDIAN: 2.0
+      ELDER_GUARDIAN: 50
+      PILLAGER: 2.0
+      VINDICATOR: 3.0
+      EVOKER: 10
+      VEX: 0.5
+      RAVAGER: 15
+      BLAZE: 3.0
+      GHAST: 4.0
+      WITHER_SKELETON: 4.0
+      PIGLIN: 1.0
+      PIGLIN_BRUTE: 5.0
+      ZOMBIFIED_PIGLIN: 0.3
+      HOGLIN: 2.0
+      ZOGLIN: 2.0
+      SHULKER: 4.0
+      BREEZE: 4.0
+      CREAKING: 3.0
+      WARDEN: 100
+      WITHER: 250
+      ENDER_DRAGON: 500
+  fisherman:
+    name: Fisherman
+    icon: FISHING_ROD
+    color: AQUA
+    description: Catch fish and treasure.
+    fish:
+      COD: 1.0
+      SALMON: 1.2
+      PUFFERFISH: 1.5
+      TROPICAL_FISH: 2.0
+      OTHER: 0.5
+  enchanter:
+    name: Enchanter
+    icon: ENCHANTING_TABLE
+    color: LIGHT_PURPLE
+    description: Enchant items at an enchanting table. Pays per level spent.
+    enchant:
+      LEVEL: 1.5
+  smelter:
+    name: Smelter
+    icon: BLAST_FURNACE
+    color: DARK_RED
+    description: Smelt ores and cook food. Paid when you take the output from a furnace.
+    smelt:
+      IRON_INGOT: 0.5
+      GOLD_INGOT: 0.8
+      COPPER_INGOT: 0.2
+      NETHERITE_SCRAP: 8.0
+      GLASS: 0.02
+      BRICK: 0.05
+      COOKED_BEEF: 0.1
+      COOKED_PORKCHOP: 0.1
+      COOKED_CHICKEN: 0.1
+      COOKED_MUTTON: 0.1
+      COOKED_RABBIT: 0.1
+      COOKED_COD: 0.1
+      COOKED_SALMON: 0.1
+      BAKED_POTATO: 0.05
+      DRIED_KELP: 0.02

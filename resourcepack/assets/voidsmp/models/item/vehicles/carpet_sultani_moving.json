@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/carpet_sultani",
+  "textures": {
+    "m": "voidsmp:item/vehicles/fx/magic"
+  }
+}

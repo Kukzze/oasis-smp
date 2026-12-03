@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_staffs_and_wands",
+  "result": {
+    "id": "minecraft:warped_fungus_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/tide_wand",
+      "minecraft:custom_name": {
+        "text": "Tidal Wand",
+        "color": "dark_aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Channels the power of tide",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Right-click: a tide bolt for 4 damage that slows",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "1.2s cooldown, 24 block range",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "tide_wand",
+        "v5w": true
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 1.2,
+        "cooldown_group": "voidsmp:v5_tide_wand"
+      }
+    }
+  },
+  "pattern": [
+    "  P",
+    " S ",
+    "Q  "
+  ],
+  "key": {
+    "P": "minecraft:prismarine_shard",
+    "Q": "minecraft:nautilus_shell",
+    "S": "minecraft:stick"
+  }
+}

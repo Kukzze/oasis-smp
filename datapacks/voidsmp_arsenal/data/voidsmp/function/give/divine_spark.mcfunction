@@ -1,0 +1,1 @@
+give @s minecraft:test_block[minecraft:item_model="voidsmp:v5/divine_spark",minecraft:custom_name={"text":"Divine Spark","color":"yellow","italic":false,"bold":true},minecraft:lore=[{"text":"A spark of the gods, forged from a Nether Star","color":"gray","italic":false}],minecraft:custom_data={"voidsmp":"divine_spark"},minecraft:rarity="rare",minecraft:max_stack_size=64] 1

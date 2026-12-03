@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_staffs_and_wands",
+  "result": {
+    "id": "minecraft:warped_fungus_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/storm_staff",
+      "minecraft:custom_name": {
+        "text": "Thunder Staff",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Channels the power of storm",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Right-click: a storm bolt for 7 damage that chain lightning",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Impact chains lightning",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "2.5s cooldown, 36 block range",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "storm_staff",
+        "v5w": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 2.5,
+        "cooldown_group": "voidsmp:v5_storm_staff"
+      }
+    }
+  },
+  "pattern": [
+    "QPQ",
+    " C ",
+    " S "
+  ],
+  "key": {
+    "P": "minecraft:lightning_rod",
+    "Q": "minecraft:redstone_block",
+    "C": "minecraft:command_block",
+    "S": "minecraft:stick"
+  }
+}

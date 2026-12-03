@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/trickster_fang",
+      "minecraft:custom_name": {
+        "text": "Trickster's Fang",
+        "color": "dark_green",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Now you see me",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: you turn invisible for 3s",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "The target is dazed and blinded",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "trickster_fang"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_trickster_fang_attack_damage",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_trickster_fang_attack_speed",
+          "amount": -1.2000000000000002,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/trickster_fang": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "PF",
+    "BS"
+  ],
+  "key": {
+    "P": "minecraft:phantom_membrane",
+    "F": "minecraft:fermented_spider_eye",
+    "B": "minecraft:iron_sword",
+    "S": "minecraft:jigsaw"
+  }
+}

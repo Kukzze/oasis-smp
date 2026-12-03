@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/heli_do_pankha",
+  "textures": {
+    "r": "voidsmp:item/vehicles/fx/rotor"
+  }
+}

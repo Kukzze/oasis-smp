@@ -1,0 +1,6 @@
+{
+  "parent": "voidsmp:item/vehicles/ufo_chai_saucer",
+  "textures": {
+    "g": "voidsmp:item/vehicles/fx/glow_gold"
+  }
+}

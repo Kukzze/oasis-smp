@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1
+  },
+  "pattern": [
+    "SSS",
+    " D ",
+    " D "
+  ],
+  "key": {
+    "S": "minecraft:prismarine_shard",
+    "D": "minecraft:diamond"
+  }
+}

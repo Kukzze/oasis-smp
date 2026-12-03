@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "voidsmp_arsenal",
+  "result": {
+    "id": "minecraft:diamond_hoe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:krishi_hoe",
+      "minecraft:custom_name": {
+        "text": "Krishi Hoe",
+        "color": "green",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "A blessing for every farmer",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Sneak while holding: harvest and replant ripe crops around you",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "krishi_hoe"
+      },
+      "minecraft:unbreakable": {},
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 5,
+        "minecraft:unbreaking": 3
+      }
+    }
+  },
+  "ingredients": [
+    "minecraft:diamond_hoe",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:bone_block",
+    "minecraft:hay_block"
+  ]
+}

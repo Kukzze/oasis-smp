@@ -1,0 +1,11 @@
+# OasisWeb settings. Restart the server after editing.
+# Handshake port the website uses to mark its status ping as a bridge request.
+bridge-port: 41337
+# Players with this permission are left out of the online list, the known-player list and the chat feed.
+exclude-permission: oasisweb.hidden
+# Publish each online player's health.
+expose-health: false
+# Publish how long each online player has been idle.
+expose-idle: false
+# Publish which dimension each online player is in.
+expose-dimension: true

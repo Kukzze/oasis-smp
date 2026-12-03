@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/second_dawn",
+      "minecraft:custom_name": {
+        "text": "Second Dawn Stone",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it to cheat death once",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Saves you from death: full heal, Resistance III and night vision",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "second_dawn"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:death_protection": {
+        "death_effects": [
+          {
+            "type": "minecraft:clear_all_effects"
+          },
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:instant_health",
+                "amplifier": 3,
+                "duration": 20
+              },
+              {
+                "id": "minecraft:resistance",
+                "amplifier": 2,
+                "duration": 160
+              },
+              {
+                "id": "minecraft:night_vision",
+                "amplifier": 0,
+                "duration": 1200
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "pattern": [
+    "GNG",
+    "NTN",
+    "GNG"
+  ],
+  "key": {
+    "G": "minecraft:glowstone",
+    "N": "minecraft:nether_star",
+    "T": "minecraft:totem_of_undying"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "used": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:paper",
+          "predicates": {
+            "minecraft:custom_data": {
+              "voidsmp": "scroll_baan_varsha"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "voidsmp:v3/use_item/scroll_baan_varsha"
+  }
+}

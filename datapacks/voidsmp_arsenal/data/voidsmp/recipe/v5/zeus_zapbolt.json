@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_staffs",
+  "result": {
+    "id": "minecraft:warped_fungus_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/zeus_zapbolt",
+      "minecraft:custom_name": {
+        "text": "Zeus Zapbolt",
+        "color": "yellow",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The thunderbolt of the king of the gods. Zap!",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Right-click: hurl a lightning bolt that chains to 3 more foes",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "9 damage + chain lightning (3s cooldown)",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "zeus_zapbolt",
+        "v5w": true
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:unbreakable": {},
+      "minecraft:use_cooldown": {
+        "seconds": 3,
+        "cooldown_group": "voidsmp:v5_zeus_zapbolt"
+      }
+    }
+  },
+  "pattern": [
+    "LSL",
+    "RBR",
+    " B "
+  ],
+  "key": {
+    "L": "minecraft:lightning_rod",
+    "S": "minecraft:test_block",
+    "R": "minecraft:redstone_block",
+    "B": "minecraft:breeze_rod"
+  }
+}

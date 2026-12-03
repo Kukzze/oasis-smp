@@ -1,0 +1,11 @@
+name: OasisWeb
+version: 1.0.0
+main: net.voidsmp.web.OasisWebPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+description: Publishes online players, player levels and the public chat feed to the server website through the status ping.
+permissions:
+  oasisweb.hidden:
+    description: Leaves the player out of every list published to the website.
+    default: false

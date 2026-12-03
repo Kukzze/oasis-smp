@@ -1,0 +1,174 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "voidsmp:block/head_daanav_face",
+    "face": "voidsmp:block/head_daanav_face",
+    "side": "voidsmp:block/head_daanav_side",
+    "back": "voidsmp:block/head_daanav_back",
+    "top": "voidsmp:block/head_daanav_top",
+    "bottom": "voidsmp:block/head_daanav_bottom",
+    "horn": "voidsmp:block/horn_gold"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "north": {
+          "texture": "#face"
+        },
+        "south": {
+          "texture": "#back"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        16,
+        5
+      ],
+      "to": [
+        4,
+        21,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#horn"
+        },
+        "up": {
+          "texture": "#horn"
+        },
+        "north": {
+          "texture": "#horn"
+        },
+        "south": {
+          "texture": "#horn"
+        },
+        "west": {
+          "texture": "#horn"
+        },
+        "east": {
+          "texture": "#horn"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        21,
+        5.5
+      ],
+      "to": [
+        2,
+        25,
+        7.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#horn"
+        },
+        "up": {
+          "texture": "#horn"
+        },
+        "north": {
+          "texture": "#horn"
+        },
+        "south": {
+          "texture": "#horn"
+        },
+        "west": {
+          "texture": "#horn"
+        },
+        "east": {
+          "texture": "#horn"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        16,
+        5
+      ],
+      "to": [
+        15,
+        21,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#horn"
+        },
+        "up": {
+          "texture": "#horn"
+        },
+        "north": {
+          "texture": "#horn"
+        },
+        "south": {
+          "texture": "#horn"
+        },
+        "west": {
+          "texture": "#horn"
+        },
+        "east": {
+          "texture": "#horn"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        21,
+        5.5
+      ],
+      "to": [
+        15,
+        25,
+        7.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#horn"
+        },
+        "up": {
+          "texture": "#horn"
+        },
+        "north": {
+          "texture": "#horn"
+        },
+        "south": {
+          "texture": "#horn"
+        },
+        "west": {
+          "texture": "#horn"
+        },
+        "east": {
+          "texture": "#horn"
+        }
+      }
+    }
+  ]
+}

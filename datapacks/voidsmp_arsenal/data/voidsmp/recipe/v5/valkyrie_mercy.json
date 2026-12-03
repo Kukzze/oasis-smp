@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/valkyrie_mercy",
+      "minecraft:custom_name": {
+        "text": "Valkyrie's Mercy",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it to cheat death once",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Saves you from death and carries you to safety: Slow Falling, Speed II, Regeneration II",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "valkyrie_mercy"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:death_protection": {
+        "death_effects": [
+          {
+            "type": "minecraft:clear_all_effects"
+          },
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:slow_falling",
+                "amplifier": 0,
+                "duration": 400
+              },
+              {
+                "id": "minecraft:speed",
+                "amplifier": 1,
+                "duration": 300
+              },
+              {
+                "id": "minecraft:regeneration",
+                "amplifier": 1,
+                "duration": 200
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "pattern": [
+    "PEP",
+    "PTP",
+    "PSP"
+  ],
+  "key": {
+    "P": "minecraft:phantom_membrane",
+    "E": "minecraft:elytra",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:jigsaw"
+  }
+}

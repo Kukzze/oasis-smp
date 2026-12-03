@@ -1,0 +1,20 @@
+name: InfiniteParkour
+version: 1.0.0
+main: net.voidsmp.parkour.ParkourPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+description: Endless procedurally generated parkour in a private lane of its own void world, with checkpoint rewards and a leaderboard.
+commands:
+  parkour:
+    description: Join, leave or restart infinite parkour, or view the leaderboard.
+    usage: /parkour [join|leave|restart|top]
+    aliases: [pk]
+    permission: parkour.play
+permissions:
+  parkour.play:
+    description: Allows playing infinite parkour and viewing the leaderboard.
+    default: true
+  parkour.bypass:
+    description: Allows using every command during a parkour run.
+    default: op

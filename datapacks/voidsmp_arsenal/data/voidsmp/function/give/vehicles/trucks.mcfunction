@@ -1,0 +1,6 @@
+function voidsmp:give/truck_dhaba_hauler
+function voidsmp:give/truck_rangeela
+function voidsmp:give/truck_mitti_tipper
+function voidsmp:give/truck_paani_tanker
+function voidsmp:give/truck_container_raja
+function voidsmp:give/truck_highway_haathi

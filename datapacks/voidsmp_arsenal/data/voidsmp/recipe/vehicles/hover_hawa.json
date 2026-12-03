@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "voidsmp_vehicles_boats",
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:vehicles/hover_hawa",
+      "minecraft:custom_name": {
+        "text": "Hawa Skimmer",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Rides on a cushion of air",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Hovercraft (land and water), 2 seats",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Top speed 60 km/h, health 60",
+          "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Right-click a block to place it",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "W/S to drive, steer with the mouse, Shift to get out",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Sneak + right-click it to pick it up",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "hover_hawa",
+        "PublicBukkitValues": {
+          "voidsmp:vehicle": "hover_hawa"
+        }
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "!minecraft:max_damage": {},
+      "!minecraft:damage": {}
+    }
+  },
+  "pattern": [
+    "CBC",
+    "XEX"
+  ],
+  "key": {
+    "E": "minecraft:command_block_minecart",
+    "B": "minecraft:breeze_rod",
+    "C": "minecraft:white_concrete",
+    "X": "minecraft:wind_charge"
+  }
+}

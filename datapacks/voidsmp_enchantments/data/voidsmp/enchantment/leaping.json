@@ -1,0 +1,45 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.voidsmp.leaping",
+    "fallback": "Leaping"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "attribute": "minecraft:jump_strength",
+        "id": "voidsmp:enchantment.leaping_jump",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.07,
+          "per_level_above_first": 0.07
+        },
+        "operation": "add_value"
+      },
+      {
+        "attribute": "minecraft:safe_fall_distance",
+        "id": "voidsmp:enchantment.leaping_fall",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 1.5,
+          "per_level_above_first": 1.5
+        },
+        "operation": "add_value"
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 55,
+    "per_level_above_first": 10
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "slots": [
+    "feet"
+  ],
+  "supported_items": "#minecraft:enchantable/foot_armor",
+  "weight": 2
+}

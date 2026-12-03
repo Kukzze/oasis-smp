@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "id": "minecraft:stick",
+    "count": 16
+  },
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": "#minecraft:logs"
+  }
+}

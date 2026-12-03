@@ -1,0 +1,7 @@
+# The EconomyShopGUI main menu that gets the Arsenal and Garage buttons.
+server-shop:
+  # Plain text of the main menu title (inventory-main-shop-title in its language file, without colour codes).
+  title: Server Shop
+  # Raw inventory slots, counted from 0. They must hold a filler pane or nothing.
+  arsenal-slot: 38
+  garage-slot: 42

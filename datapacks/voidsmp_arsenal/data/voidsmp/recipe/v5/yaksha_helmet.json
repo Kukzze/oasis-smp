@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_mythic_armour",
+  "result": {
+    "id": "minecraft:netherite_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/yaksha_helmet",
+      "minecraft:custom_name": {
+        "text": "Yaksha Helmet",
+        "color": "dark_aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Yaksha set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Luck III and Hero of the Village",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "yaksha_helmet",
+        "voidsmp_set": "v5_yaksha"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "head",
+        "asset_id": "voidsmp:v5_yaksha",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:v5_yaksha_helmet_armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:v5_yaksha_helmet_armor_toughness",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "voidsmp:v5_yaksha_helmet_knockback_resistance",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:luck",
+          "id": "voidsmp:v5_yaksha_helmet_luck_bonus",
+          "amount": 1.5,
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "MTM",
+    " B ",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:emerald_block",
+    "T": "minecraft:test_instance_block",
+    "B": "minecraft:netherite_helmet"
+  }
+}

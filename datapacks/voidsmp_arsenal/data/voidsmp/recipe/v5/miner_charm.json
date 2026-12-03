@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_charms_and_relics",
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/miner_charm",
+      "minecraft:custom_name": {
+        "text": "Miner's Charm",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hold it in your offhand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "+25% block break speed",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Haste",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "miner_charm"
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 1,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:block_break_speed",
+          "id": "voidsmp:v5_miner_charm_block_break_speed_0",
+          "amount": 0.25,
+          "operation": "add_multiplied_base",
+          "slot": "offhand"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    "ITI",
+    "GRG",
+    "ITI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "T": "minecraft:torch",
+    "G": "minecraft:gold_block",
+    "R": "minecraft:debug_stick"
+  }
+}

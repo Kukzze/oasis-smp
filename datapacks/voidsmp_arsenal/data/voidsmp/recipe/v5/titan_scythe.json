@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_legendary_weapons",
+  "result": {
+    "id": "minecraft:netherite_hoe",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/titan_scythe",
+      "minecraft:custom_name": {
+        "text": "Titan's Time Scythe",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The scythe of the father of time",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "On hit: time slows for the target (Slowness IV)",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "You gain Haste",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "titan_scythe"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "voidsmp:v5_titan_scythe_attack_damage",
+          "amount": 11,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "voidsmp:v5_titan_scythe_attack_speed",
+          "amount": -3,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:enchantments": {
+        "voidsmp:v5/legend/titan_scythe": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    "CCC",
+    "G H",
+    "S  "
+  ],
+  "key": {
+    "C": "minecraft:clock",
+    "G": "minecraft:gold_block",
+    "H": "minecraft:netherite_hoe",
+    "S": "minecraft:test_block"
+  }
+}

@@ -1,0 +1,31 @@
+name: ArsenalShop
+version: 1.1.0
+main: net.voidsmp.arsenalshop.ArsenalShopPlugin
+api-version: '26.3'
+author: Kukzze
+website: https://github.com/Kukzze
+depend: [Vault]
+softdepend: [EconomyShopGUI, Essentials]
+description: Buy-only shop and recipe browser for the custom arsenal and vehicles, linked from the server shop.
+commands:
+  arsenal:
+    description: Open the Arsenal shop (custom weapons, armour, tools and more).
+    usage: /arsenal [garage]
+    aliases: [customshop, ashop]
+    permission: arsenalshop.use
+  recipes:
+    description: Browse the crafting recipe of every custom item and vehicle, by category.
+    usage: /recipes [garage]
+    aliases: [customrecipes, crecipes]
+    permission: arsenalshop.use
+  garage:
+    description: Open the Garage shop (vehicles).
+    usage: /garage
+    permission: arsenalshop.use
+permissions:
+  arsenalshop.use:
+    description: Open and buy from the Arsenal and Garage shops.
+    default: true
+  arsenalshop.admin:
+    description: Reload the shop catalog.
+    default: op

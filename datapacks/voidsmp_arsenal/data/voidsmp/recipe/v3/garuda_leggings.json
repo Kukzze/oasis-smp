@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v3",
+  "result": {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:garuda_leggings",
+      "minecraft:custom_name": {
+        "text": "Garuda Pairhan",
+        "color": "white",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Part of the Garuda set",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Full set: Speed II; sneak in the air to glide down",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "garuda_leggings",
+        "voidsmp_set": "garuda"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "voidsmp:garuda",
+        "equip_sound": "minecraft:item.armor.equip_diamond"
+      },
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "voidsmp:garuda_leggings_armor",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "voidsmp:garuda_leggings_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ]
+    }
+  },
+  "pattern": [
+    " S ",
+    "MPM",
+    " S "
+  ],
+  "key": {
+    "S": "minecraft:debug_stick",
+    "M": "minecraft:phantom_membrane",
+    "P": "minecraft:diamond_leggings"
+  }
+}

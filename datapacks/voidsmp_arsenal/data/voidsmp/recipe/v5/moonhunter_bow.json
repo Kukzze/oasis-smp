@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "voidsmp_v5_bows",
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "voidsmp:v5/moonhunter_bow",
+      "minecraft:custom_name": {
+        "text": "Moonhunter Bow",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "The silver bow of the goddess of the hunt",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Arrows slow their target and make it glow",
+          "color": "yellow",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "voidsmp": "moonhunter_bow"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:enchantments": {
+        "minecraft:power": 6,
+        "minecraft:punch": 1,
+        "voidsmp:v5/legend/moonhunter_bow": 1
+      },
+      "minecraft:unbreakable": {}
+    }
+  },
+  "pattern": [
+    " IS",
+    "B R",
+    " IS"
+  ],
+  "key": {
+    "I": "minecraft:iron_block",
+    "S": "minecraft:string",
+    "B": "minecraft:bow",
+    "R": "minecraft:jigsaw"
+  }
+}

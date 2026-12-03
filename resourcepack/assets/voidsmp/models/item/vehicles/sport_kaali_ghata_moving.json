@@ -1,0 +1,8 @@
+{
+  "parent": "voidsmp:item/vehicles/sport_kaali_ghata",
+  "textures": {
+    "g": "voidsmp:item/vehicles/fx/glow_purple",
+    "t": "voidsmp:item/vehicles/fx/tread",
+    "w": "voidsmp:item/vehicles/fx/wheel"
+  }
+}
