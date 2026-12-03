@@ -1,4 +1,4 @@
-// VoidSMP v3: armor sets, shields, accessories, foods, scrolls, bosses, guns, ammo and gadgets.
+// Oasis SMP v3: armor sets, shields, accessories, foods, scrolls, bosses, guns, ammo and gadgets.
 // Writes into custom/dp (data pack) and custom/rp (resource pack assets). Idempotent: owns data/voidsmp/function/v3,
 // the v3 recipes/advancements/loot tables and the asset files it names.
 // Usage: node v3.js

@@ -1,4 +1,4 @@
-// Procedural pixel art for the VoidSMP tools and materials (32x32), built on the Arsenal texture helpers.
+// Procedural pixel art for the Oasis SMP tools and materials (32x32), built on the Arsenal texture helpers.
 'use strict';
 const T = require('./textures.js');
 

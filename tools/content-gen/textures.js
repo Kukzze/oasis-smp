@@ -1,4 +1,4 @@
-// Procedural pixel-art textures for the VoidSMP Arsenal resource pack.
+// Procedural pixel-art textures for the Oasis SMP Arsenal resource pack.
 // Every texture is drawn from implicit shapes, then outlined, and encoded as PNG without dependencies.
 'use strict';
 const zlib = require('zlib');

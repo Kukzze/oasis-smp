@@ -1,4 +1,4 @@
-// Generates the VoidSMP mob texture pack: every mob texture from the 26.3 client gets a new look.
+// Generates the Oasis SMP mob texture pack: every mob texture from the 26.3 client gets a new look.
 // Each mob family has a hand-picked gradient palette that is mapped onto the original shading, so form and
 // detail survive while colours change completely. Humanoid skin tones are kept so faces stay readable, and
 // bright eye/glow pixels are boosted into a neon accent colour.

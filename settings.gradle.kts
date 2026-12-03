@@ -1,4 +1,4 @@
-rootProject.name = "voidsmp"
+rootProject.name = "oasis-smp"
 
 val plugins = listOf(
     "arsenalshop", "backpack", "blastguard", "jobs", "oasiscore",

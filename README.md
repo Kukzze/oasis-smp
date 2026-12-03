@@ -1,4 +1,4 @@
-# VoidSMP
+# Oasis SMP
 
 Plugins, datapacks and the resource pack that run the Gamer's Oasis SMP, a Paper 26.3 survival server.
 Everything here is written for this server, but each plugin works on its own and can be dropped into any

@@ -1,4 +1,4 @@
-// VoidSMP extras: crafting recipes for the Arsenal weapons, new tools and materials, and data-driven enchantments.
+// Oasis SMP extras: crafting recipes for the Arsenal weapons, new tools and materials, and data-driven enchantments.
 // Works on top of the tested Arsenal v1 data pack copied to custom/dp and its assets in custom/rp.
 // Usage: node extras.js   (idempotent; rewrites only the files it owns)
 'use strict';
@@ -391,7 +391,7 @@ const EDP = path.join(ROOT, 'dp_enchantments');
 fs.rmSync(EDP, { recursive: true, force: true });
 fs.rmSync(path.join(DD, 'enchantment'), { recursive: true, force: true });
 fs.rmSync(path.join(DP, 'data/minecraft/tags/enchantment'), { recursive: true, force: true });
-json(path.join(EDP, 'pack.mcmeta'), { pack: { description: 'VoidSMP custom enchantments', min_format: 121, max_format: 121 } });
+json(path.join(EDP, 'pack.mcmeta'), { pack: { description: 'Oasis SMP custom enchantments', min_format: 121, max_format: 121 } });
 for (const [id, e] of Object.entries(ENCH)) {
   const rare = e.weight <= 1;
   json(path.join(EDP, 'data', NS, 'enchantment', id + '.json'), {

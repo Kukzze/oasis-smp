@@ -1,4 +1,4 @@
-// Builds the final VoidSMP resource pack zip: mob voices (rp-work/pack), mob textures (rp-work/mobs, from indian.js
+// Builds the final Oasis SMP resource pack zip: mob voices (rp-work/pack), mob textures (rp-work/mobs, from indian.js
 // and monsters.js) and the custom item assets (smp/custom/rp, if present). Validates every JSON file and prints
 // the SHA-1.
 // Usage: node package.js <out.zip>

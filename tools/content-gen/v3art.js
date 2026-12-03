@@ -1,4 +1,4 @@
-// Procedural pixel art for VoidSMP v3: guns, ammo, gadgets, foods, accessories, scrolls, boss items, shields.
+// Procedural pixel art for Oasis SMP v3: guns, ammo, gadgets, foods, accessories, scrolls, boss items, shields.
 // Armor icons and worn layers are recoloured from the official 26.3 textures (see v3.js).
 'use strict';
 const T = require('./textures.js');

@@ -1,4 +1,4 @@
-// Builds the VoidSMP Arsenal resource pack (custom/rp) and data pack (custom/dp), then zips the resource pack.
+// Builds the Oasis SMP Arsenal resource pack (custom/rp) and data pack (custom/dp), then zips the resource pack.
 // Usage: node build.js
 'use strict';
 const fs = require('fs');
@@ -109,7 +109,7 @@ const MOBS = {
 
 // ================================================================== RESOURCE PACK
 json(path.join(RP, 'pack.mcmeta'), {
-  pack: { description: { text: 'VoidSMP Arsenal - divine weapons and demons', color: 'gold' }, min_format: RESOURCE_FORMAT, max_format: 99 },
+  pack: { description: { text: 'Oasis SMP Arsenal - divine weapons and demons', color: 'gold' }, min_format: RESOURCE_FORMAT, max_format: 99 },
 });
 const RA = path.join(RP, 'assets', NS);
 function saveTexture(rel, entry) {
@@ -176,7 +176,7 @@ for (const [name, m] of Object.entries(MOBS)) {
 
 // ================================================================== DATA PACK
 json(path.join(DP, 'pack.mcmeta'), {
-  pack: { description: 'VoidSMP Arsenal - divine weapons and demons', min_format: DATA_FORMAT, max_format: DATA_FORMAT },
+  pack: { description: 'Oasis SMP Arsenal - divine weapons and demons', min_format: DATA_FORMAT, max_format: DATA_FORMAT },
 });
 const DD = path.join(DP, 'data', NS);
 json(path.join(DP, 'data/minecraft/tags/function/load.json'), { values: [`${NS}:load`, `${NS}:load2`] });
